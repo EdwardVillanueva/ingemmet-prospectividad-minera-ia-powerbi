@@ -84,6 +84,12 @@ flowchart LR
 
 ## 4. Fuentes Oficiales de Datos (GEOCATMIN — INGEMMET)
 
+- **Visor oficial GEOCATMIN (acceso libre y exploración directa):** https://geocatmin.ingemmet.gob.pe/geocatmin/
+- **Fichas descargables en el Portal GEOCATMIN (LPK):**
+  - [Franja Costera Central (8 modelos IA)](https://geocatmin.ingemmet.gob.pe/portal/home/item.html?id=46a5fd92d4c14cd59e970bbfa4bde8a3)
+  - [Litio — Sur del Perú (RF-MLP)](https://geocatmin.ingemmet.gob.pe/portal/home/item.html?id=472705d2845543f889eceed71d71fe58)
+
+### Endpoints Técnicos (ArcGIS REST / Datos Directos)
 - **Servicio MapServer de Prospectividad Minera con IA (incluye capas 5–9 Áncash–La Libertad):**
   `https://geocatmin.ingemmet.gob.pe/arcgis/rest/services/SERV_Prospectividad_Minera_con_IA/MapServer`
 - **Paquete LPK — Franja Costera Central (8 modelos):**
