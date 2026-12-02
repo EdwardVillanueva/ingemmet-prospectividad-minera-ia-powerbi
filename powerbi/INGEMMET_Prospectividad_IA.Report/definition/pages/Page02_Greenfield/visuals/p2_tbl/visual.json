@@ -1,0 +1,214 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "p2_tbl",
+  "position": {
+    "x": 588,
+    "y": 454,
+    "z": 1200,
+    "height": 234,
+    "width": 676,
+    "tabOrder": 1200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Distrito"
+                    }
+                  },
+                  "Property": "Distrito_Completo"
+                }
+              },
+              "queryRef": "Dim_Distrito.Distrito_Completo",
+              "displayName": "Distrito — Departamento"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Mineral"
+                    }
+                  },
+                  "Property": "Nombre_Corto"
+                }
+              },
+              "queryRef": "Dim_Mineral.Nombre_Corto",
+              "displayName": "Mineral"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Prospectividad_Distrito"
+                    }
+                  },
+                  "Property": "Clasificacion_Exploracion"
+                }
+              },
+              "queryRef": "Fact_Prospectividad_Distrito.Clasificacion_Exploracion",
+              "displayName": "Estrategia"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Área Libre P90 Distrito (km²)"
+                }
+              },
+              "queryRef": "_Medidas.Área Libre P90 Distrito (km²)",
+              "displayName": "Libre (km²)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Libre en P90 Distrital"
+                }
+              },
+              "queryRef": "_Medidas.% Libre en P90 Distrital",
+              "displayName": "% Libre"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Percentil Máximo"
+                }
+              },
+              "queryRef": "_Medidas.Percentil Máximo",
+              "displayName": "Fav. IA"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "IOI Máximo"
+                }
+              },
+              "queryRef": "_Medidas.IOI Máximo",
+              "displayName": "IOI"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Medidas"
+                  }
+                },
+                "Property": "IOI Máximo"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Ranking Accionable de Distritos para Exploración Greenfield'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

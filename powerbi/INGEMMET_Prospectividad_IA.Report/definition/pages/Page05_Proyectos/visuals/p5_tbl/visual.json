@@ -1,0 +1,228 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "p5_tbl",
+  "position": {
+    "x": 588,
+    "y": 214,
+    "z": 1200,
+    "height": 474,
+    "width": 676,
+    "tabOrder": 1200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Proyectos_Mineros"
+                    }
+                  },
+                  "Property": "Unidad"
+                }
+              },
+              "queryRef": "Fact_Proyectos_Mineros.Unidad",
+              "displayName": "Unidad"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Proyectos_Mineros"
+                    }
+                  },
+                  "Property": "Etapa_Inversion"
+                }
+              },
+              "queryRef": "Fact_Proyectos_Mineros.Etapa_Inversion",
+              "displayName": "Etapa"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Proyectos_Mineros"
+                    }
+                  },
+                  "Property": "Departamento"
+                }
+              },
+              "queryRef": "Fact_Proyectos_Mineros.Departamento",
+              "displayName": "Depto."
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Proyectos_Mineros"
+                    }
+                  },
+                  "Property": "Metales_Principales"
+                }
+              },
+              "queryRef": "Fact_Proyectos_Mineros.Metales_Principales",
+              "displayName": "Metales"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Proyectos_Mineros"
+                    }
+                  },
+                  "Property": "Mineral_IA_Nombre"
+                }
+              },
+              "queryRef": "Fact_Proyectos_Mineros.Mineral_IA_Nombre",
+              "displayName": "Modelo IA"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Proyectos_Mineros"
+                    }
+                  },
+                  "Property": "Max_Score_IA"
+                }
+              },
+              "queryRef": "Fact_Proyectos_Mineros.Max_Score_IA",
+              "displayName": "Fav. IA"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Proyectos_Mineros"
+                    }
+                  },
+                  "Property": "En_Anomalia_P90"
+                }
+              },
+              "queryRef": "Fact_Proyectos_Mineros.En_Anomalia_P90",
+              "displayName": "P90"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Proyectos_Mineros"
+                    }
+                  },
+                  "Property": "Inversion_25_26_MUSD"
+                }
+              },
+              "queryRef": "Fact_Proyectos_Mineros.Inversion_25_26_MUSD",
+              "displayName": "Inv. US$M"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Fact_Proyectos_Mineros"
+                  }
+                },
+                "Property": "Max_Score_IA"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Detalle de Operaciones y Proyectos Evaluados por los 14 Modelos IA'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,124 @@
+// Medidas DAX v2 — Proyecto Inversionista INGEMMET Prospectividad IA
+
+// [01. Resumen y Favorabilidad] Formato: #,##0.0
+Área Evaluada (km²) = VAR v = SUM(Fact_Prospectividad_Distrito[Area_Evaluada_km2]) RETURN IF(v > 0, v, BLANK())
+
+// [01. Resumen y Favorabilidad] Formato: #,##0.0
+Área Alta >=P85 (km²) = VAR v = SUM(Fact_Prospectividad_Distrito[Area_Alta_km2]) RETURN IF(v > 0, v, BLANK())
+
+// [01. Resumen y Favorabilidad] Formato: #,##0.0
+Área Muy Alta >=P90 (km²) = VAR v = SUM(Fact_Prospectividad_Distrito[Area_Muy_Alta_km2]) RETURN IF(v > 0, v, BLANK())
+
+// [01. Resumen y Favorabilidad] Formato: #,##0.0
+Área Extrema >=P95 (km²) = VAR v = SUM(Fact_Prospectividad_Distrito[Area_Extrema_km2]) RETURN IF(v > 0, v, BLANK())
+
+// [01. Resumen y Favorabilidad] Formato: 0.0%
+% Territorio Top P90 = DIVIDE([Área Muy Alta >=P90 (km²)], [Área Evaluada (km²)], 0)
+
+// [01. Resumen y Favorabilidad] Formato: 0.0%
+Percentil Promedio = AVERAGE(Fact_Prospectividad_Distrito[Percentil_Promedio])
+
+// [01. Resumen y Favorabilidad] Formato: 0.0%
+Percentil Máximo = MAX(Fact_Prospectividad_Distrito[Percentil_Max])
+
+// [01. Resumen y Favorabilidad] Formato: #,##0
+Distritos con Anomalía P90 = CALCULATE(DISTINCTCOUNT(Fact_Prospectividad_Distrito[UBIGEO]), Fact_Prospectividad_Distrito[Area_Muy_Alta_km2] > 0)
+
+// [02. Radar Greenfield] Formato: #,##0.0
+Área Libre P90 Distrito (km²) = VAR v = SUM(Fact_Prospectividad_Distrito[Area_P90_Libre_km2]) RETURN IF(v > 0, v, BLANK())
+
+// [02. Radar Greenfield] Formato: #,##0.0
+Área Concesionada P90 Distrito (km²) = VAR v = SUM(Fact_Prospectividad_Distrito[Area_P90_Concesionada_km2]) RETURN IF(v > 0, v, BLANK())
+
+// [02. Radar Greenfield] Formato: #,##0.0
+Área ANP P90 Distrito (km²) = VAR v = SUM(Fact_Prospectividad_Distrito[Area_P90_ANP_km2]) RETURN IF(v > 0, v, BLANK())
+
+// [02. Radar Greenfield] Formato: 0.0%
+% Libre en P90 Distrital = DIVIDE([Área Libre P90 Distrito (km²)], [Área Muy Alta >=P90 (km²)], 0)
+
+// [02. Radar Greenfield] Formato: #,##0
+Distritos Greenfield Prioritarios = CALCULATE(DISTINCTCOUNT(Fact_Prospectividad_Distrito[UBIGEO]), Fact_Prospectividad_Distrito[Clasificacion_Exploracion] = "Greenfield Prioritario")
+
+// [02. Radar Greenfield] Formato: #,##0.0
+Área Libre Oportunidad P90 (km²) = CALCULATE(SUM(Fact_Oportunidad_Territorial[Area_Libre_Oportunidad_km2]), Fact_Oportunidad_Territorial[Umbral] = "Muy Alta (>=0.90)")
+
+// [02. Radar Greenfield] Formato: #,##0.0
+Área Concesionada P90 (km²) = CALCULATE(SUM(Fact_Oportunidad_Territorial[Area_Concesionada_Vigente_km2]) + SUM(Fact_Oportunidad_Territorial[Area_Concesion_Y_ANP_km2]), Fact_Oportunidad_Territorial[Umbral] = "Muy Alta (>=0.90)")
+
+// [02. Radar Greenfield] Formato: #,##0.0
+Área ANP/Restringida P90 (km²) = CALCULATE(SUM(Fact_Oportunidad_Territorial[Area_ANP_Restringida_Sin_Concesion_km2]) + SUM(Fact_Oportunidad_Territorial[Area_Concesion_Y_ANP_km2]), Fact_Oportunidad_Territorial[Umbral] = "Muy Alta (>=0.90)")
+
+// [02. Radar Greenfield] Formato: #,##0.0
+Área Total Zona P90 (km²) = CALCULATE(SUM(Fact_Oportunidad_Territorial[Area_Total_Zona_km2]), Fact_Oportunidad_Territorial[Umbral] = "Muy Alta (>=0.90)")
+
+// [02. Radar Greenfield] Formato: 0.0%
+% Brecha de Oportunidad Libre = DIVIDE([Área Libre Oportunidad P90 (km²)], [Área Total Zona P90 (km²)], 0)
+
+// [03. Índice de Oportunidad (IOI)] Formato: 0.0
+IOI Promedio = VAR v = CALCULATE(AVERAGE(Fact_Prospectividad_Distrito[Indice_Oportunidad_Inversion]), Fact_Prospectividad_Distrito[Area_Muy_Alta_km2] > 0) RETURN IF(v > 0, v, BLANK())
+
+// [03. Índice de Oportunidad (IOI)] Formato: 0.0
+IOI Máximo = VAR v = MAX(Fact_Prospectividad_Distrito[Indice_Oportunidad_Inversion]) RETURN IF(v > 0, v, BLANK())
+
+// [03. Índice de Oportunidad (IOI)] Formato: 0.0
+Top 8 Distritos — IOI = VAR v = [IOI Máximo] RETURN IF(ISBLANK(v) || v <= 0, BLANK(), IF(RANKX(ALLSELECTED(Dim_Distrito[Distrito_Completo]), [IOI Máximo], , DESC, Dense) <= 8, v, BLANK()))
+
+// [03. Índice de Oportunidad (IOI)] Formato: #,##0.0
+Top 8 Distritos — Área Libre P90 (km²) = VAR v = [Área Libre P90 Distrito (km²)] RETURN IF(ISBLANK(v) || v <= 0, BLANK(), IF(RANKX(ALLSELECTED(Dim_Distrito[Distrito_Completo]), [Área Libre P90 Distrito (km²)], , DESC, Dense) <= 8, v, BLANK()))
+
+// [03. Índice de Oportunidad (IOI)] Formato: #,##0.0
+Top 8 Distritos — Área P90 (km²) = VAR v = [Área Muy Alta >=P90 (km²)] RETURN IF(ISBLANK(v) || v <= 0, BLANK(), IF(RANKX(ALLSELECTED(Dim_Distrito[Distrito_Completo]), [Área Muy Alta >=P90 (km²)], , DESC, Dense) <= 8, v, BLANK()))
+
+// [04. Convergencia Multimineral] Formato: #,##0
+Celdas Evaluadas (2.5 km) = COUNTROWS(Fact_Grilla_Multimineral)
+
+// [04. Convergencia Multimineral] Formato: #,##0
+Celdas Multiminerales (>=3 en P90) = CALCULATE(COUNTROWS(Fact_Grilla_Multimineral), Fact_Grilla_Multimineral[Conteo_Minerales_P90] >= 3)
+
+// [04. Convergencia Multimineral] Formato: #,##0
+Celdas Polimetálicas (>=2 en P90) = CALCULATE(COUNTROWS(Fact_Grilla_Multimineral), Fact_Grilla_Multimineral[Conteo_Minerales_P90] >= 2)
+
+// [04. Convergencia Multimineral] Formato: #,##0
+Celdas Greenfield en P90 = CALCULATE(COUNTROWS(Fact_Grilla_Multimineral), Fact_Grilla_Multimineral[Es_Oportunidad_Greenfield] = "Sí")
+
+// [04. Convergencia Multimineral] Formato: #,##0
+Minerales P90 en Celda = MAX(Fact_Grilla_Multimineral[Conteo_Minerales_P90])
+
+// [04. Convergencia Multimineral] Formato: 0.000
+Índice Multimineral Promedio = AVERAGE(Fact_Grilla_Multimineral[Indice_Multimineral])
+
+// [04. Convergencia Multimineral] Formato: 0.00
+Correlación Promedio Pares = AVERAGE(Fact_Correlacion_Minerales[Correlacion_Pearson])
+
+// [05. Competencia y Catastro] Formato: #,##0
+Concesiones en Zona Alta = DISTINCTCOUNT(Fact_Catastro_Prospectividad[CODIGOU])
+
+// [05. Competencia y Catastro] Formato: #,##0
+Hectáreas Concesionadas en P90 = VAR v = SUM(Fact_Catastro_Prospectividad[Area_En_P90_ha]) RETURN IF(v > 0, v, BLANK())
+
+// [05. Competencia y Catastro] Formato: #,##0
+Empresas Mineras Activas = CALCULATE(DISTINCTCOUNT(Fact_Catastro_Prospectividad[Titular]), Fact_Catastro_Prospectividad[Tipo_Titular] = "Empresa Minera / Corporativo")
+
+// [05. Competencia y Catastro] Formato: #,##0
+Top 8 Titulares Mineros (ha P90) = VAR v = CALCULATE([Hectáreas Concesionadas en P90], Fact_Catastro_Prospectividad[Tipo_Titular] <> "Entidad Pública / Infraestructura") RETURN IF(ISBLANK(v) || v <= 0, BLANK(), IF(RANKX(ALLSELECTED(Fact_Catastro_Prospectividad[Titular]), CALCULATE([Hectáreas Concesionadas en P90], Fact_Catastro_Prospectividad[Tipo_Titular] <> "Entidad Pública / Infraestructura"), , DESC, Dense) <= 8, v, BLANK()))
+
+// [06. Cartera MINEM 2026] Formato: #,##0
+Proyectos Mineros Evaluados = DISTINCTCOUNT(Fact_Proyectos_Mineros[COD_YACMIN])
+
+// [06. Cartera MINEM 2026] Formato: #,##0
+Proyectos en Anomalía P90 = CALCULATE(DISTINCTCOUNT(Fact_Proyectos_Mineros[COD_YACMIN]), Fact_Proyectos_Mineros[En_Anomalia_P90] = "Sí")
+
+// [06. Cartera MINEM 2026] Formato: 0.0%
+% Proyectos Validados por IA = DIVIDE([Proyectos en Anomalía P90], [Proyectos Mineros Evaluados], 0)
+
+// [06. Cartera MINEM 2026] Formato: 0.0%
+Score IA Proyecto = MAX(Fact_Proyectos_Mineros[Max_Score_IA])
+
+// [06. Cartera MINEM 2026] Formato: $#,##0.0
+Inversión Cartera 2025-26 (US$ M) = SUM(Fact_Proyectos_Mineros[Inversion_25_26_MUSD])
+
+// [06. Cartera MINEM 2026] Formato: $#,##0.0
+Exploración Cartera 2025-26 (US$ M) = SUM(Fact_Proyectos_Mineros[Exploracion_25_26_MUSD])
+
+// [01. Resumen y Favorabilidad] Formato: @
+Título Dinámico Filtro = "INGEMMET IA · " & SELECTEDVALUE(Dim_Mineral[Nombre_Mineral], "14 Modelos Oficiales") & " · " & SELECTEDVALUE(Dim_Departamento[Departamento], "14 Departamentos")

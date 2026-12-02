@@ -1,0 +1,218 @@
+table _Medidas
+	lineageTag: b269fdbd-670d-5b19-8546-d94e88c37e30
+
+	measure 'Área Evaluada (km²)' = VAR v = SUM(Fact_Prospectividad_Distrito[Area_Evaluada_km2]) RETURN IF(v > 0, v, BLANK())
+		formatString: #,##0.0
+		displayFolder: 01. Resumen y Favorabilidad
+		lineageTag: 18ee39b0-f08d-568e-9a74-45890e9882d7
+
+	measure 'Área Alta >=P85 (km²)' = VAR v = SUM(Fact_Prospectividad_Distrito[Area_Alta_km2]) RETURN IF(v > 0, v, BLANK())
+		formatString: #,##0.0
+		displayFolder: 01. Resumen y Favorabilidad
+		lineageTag: 4356787c-30fe-5416-8831-e2549ed1e2b7
+
+	measure 'Área Muy Alta >=P90 (km²)' = VAR v = SUM(Fact_Prospectividad_Distrito[Area_Muy_Alta_km2]) RETURN IF(v > 0, v, BLANK())
+		formatString: #,##0.0
+		displayFolder: 01. Resumen y Favorabilidad
+		lineageTag: 0f518db7-e3c7-5eef-8d18-7e78a8134862
+
+	measure 'Área Extrema >=P95 (km²)' = VAR v = SUM(Fact_Prospectividad_Distrito[Area_Extrema_km2]) RETURN IF(v > 0, v, BLANK())
+		formatString: #,##0.0
+		displayFolder: 01. Resumen y Favorabilidad
+		lineageTag: ac604dac-4beb-559b-8ea9-46f387c2e1ee
+
+	measure '% Territorio Top P90' = DIVIDE([Área Muy Alta >=P90 (km²)], [Área Evaluada (km²)], 0)
+		formatString: 0.0%
+		displayFolder: 01. Resumen y Favorabilidad
+		lineageTag: e9437ef7-edc3-560f-829f-d2529e3ac50f
+
+	measure 'Percentil Promedio' = AVERAGE(Fact_Prospectividad_Distrito[Percentil_Promedio])
+		formatString: 0.0%
+		displayFolder: 01. Resumen y Favorabilidad
+		lineageTag: a15c4c80-51b4-58a9-899b-99392480f631
+
+	measure 'Percentil Máximo' = MAX(Fact_Prospectividad_Distrito[Percentil_Max])
+		formatString: 0.0%
+		displayFolder: 01. Resumen y Favorabilidad
+		lineageTag: d8ead042-add2-5617-ba92-144123624a62
+
+	measure 'Distritos con Anomalía P90' = CALCULATE(DISTINCTCOUNT(Fact_Prospectividad_Distrito[UBIGEO]), Fact_Prospectividad_Distrito[Area_Muy_Alta_km2] > 0)
+		formatString: #,##0
+		displayFolder: 01. Resumen y Favorabilidad
+		lineageTag: 6607e973-8048-5e2c-9d3e-fd1f20321e22
+
+	measure 'Área Libre P90 Distrito (km²)' = VAR v = SUM(Fact_Prospectividad_Distrito[Area_P90_Libre_km2]) RETURN IF(v > 0, v, BLANK())
+		formatString: #,##0.0
+		displayFolder: 02. Radar Greenfield
+		lineageTag: f14be6b6-5669-5776-b796-3a81aa42d380
+
+	measure 'Área Concesionada P90 Distrito (km²)' = VAR v = SUM(Fact_Prospectividad_Distrito[Area_P90_Concesionada_km2]) RETURN IF(v > 0, v, BLANK())
+		formatString: #,##0.0
+		displayFolder: 02. Radar Greenfield
+		lineageTag: ec1710ff-6f5d-5bc1-abfe-83c9f7a293cf
+
+	measure 'Área ANP P90 Distrito (km²)' = VAR v = SUM(Fact_Prospectividad_Distrito[Area_P90_ANP_km2]) RETURN IF(v > 0, v, BLANK())
+		formatString: #,##0.0
+		displayFolder: 02. Radar Greenfield
+		lineageTag: f45eeff0-3257-5f18-9cb9-34d1d50e18cf
+
+	measure '% Libre en P90 Distrital' = DIVIDE([Área Libre P90 Distrito (km²)], [Área Muy Alta >=P90 (km²)], 0)
+		formatString: 0.0%
+		displayFolder: 02. Radar Greenfield
+		lineageTag: 10850054-f9c8-56e4-bef6-f0fe29523025
+
+	measure 'Distritos Greenfield Prioritarios' = CALCULATE(DISTINCTCOUNT(Fact_Prospectividad_Distrito[UBIGEO]), Fact_Prospectividad_Distrito[Clasificacion_Exploracion] = "Greenfield Prioritario")
+		formatString: #,##0
+		displayFolder: 02. Radar Greenfield
+		lineageTag: b233942f-2e20-5ae9-822c-0883e6ac5b41
+
+	measure 'Área Libre Oportunidad P90 (km²)' = CALCULATE(SUM(Fact_Oportunidad_Territorial[Area_Libre_Oportunidad_km2]), Fact_Oportunidad_Territorial[Umbral] = "Muy Alta (>=0.90)")
+		formatString: #,##0.0
+		displayFolder: 02. Radar Greenfield
+		lineageTag: f0e81e71-a319-5c39-a590-9e2e3f968336
+
+	measure 'Área Concesionada P90 (km²)' = CALCULATE(SUM(Fact_Oportunidad_Territorial[Area_Concesionada_Vigente_km2]) + SUM(Fact_Oportunidad_Territorial[Area_Concesion_Y_ANP_km2]), Fact_Oportunidad_Territorial[Umbral] = "Muy Alta (>=0.90)")
+		formatString: #,##0.0
+		displayFolder: 02. Radar Greenfield
+		lineageTag: de8b02ee-6dd1-59b8-8c69-2e51c1b1eb08
+
+	measure 'Área ANP/Restringida P90 (km²)' = CALCULATE(SUM(Fact_Oportunidad_Territorial[Area_ANP_Restringida_Sin_Concesion_km2]) + SUM(Fact_Oportunidad_Territorial[Area_Concesion_Y_ANP_km2]), Fact_Oportunidad_Territorial[Umbral] = "Muy Alta (>=0.90)")
+		formatString: #,##0.0
+		displayFolder: 02. Radar Greenfield
+		lineageTag: 4726666a-5a78-5740-bb1b-285464feec4e
+
+	measure 'Área Total Zona P90 (km²)' = CALCULATE(SUM(Fact_Oportunidad_Territorial[Area_Total_Zona_km2]), Fact_Oportunidad_Territorial[Umbral] = "Muy Alta (>=0.90)")
+		formatString: #,##0.0
+		displayFolder: 02. Radar Greenfield
+		lineageTag: 5c9f7584-3e75-58f7-a628-86227644c6ea
+
+	measure '% Brecha de Oportunidad Libre' = DIVIDE([Área Libre Oportunidad P90 (km²)], [Área Total Zona P90 (km²)], 0)
+		formatString: 0.0%
+		displayFolder: 02. Radar Greenfield
+		lineageTag: da829cf0-bca9-56e9-97d2-ba6230cffe49
+
+	measure 'IOI Promedio' = VAR v = CALCULATE(AVERAGE(Fact_Prospectividad_Distrito[Indice_Oportunidad_Inversion]), Fact_Prospectividad_Distrito[Area_Muy_Alta_km2] > 0) RETURN IF(v > 0, v, BLANK())
+		formatString: 0.0
+		displayFolder: 03. Índice de Oportunidad (IOI)
+		lineageTag: c4c4e4c2-6b64-501f-a707-2eeeceefc125
+
+	measure 'IOI Máximo' = VAR v = MAX(Fact_Prospectividad_Distrito[Indice_Oportunidad_Inversion]) RETURN IF(v > 0, v, BLANK())
+		formatString: 0.0
+		displayFolder: 03. Índice de Oportunidad (IOI)
+		lineageTag: 8222d545-d7e6-593c-be3f-ad857db4708c
+
+	measure 'Top 8 Distritos — IOI' = VAR v = [IOI Máximo] RETURN IF(ISBLANK(v) || v <= 0, BLANK(), IF(RANKX(ALLSELECTED(Dim_Distrito[Distrito_Completo]), [IOI Máximo], , DESC, Dense) <= 8, v, BLANK()))
+		formatString: 0.0
+		displayFolder: 03. Índice de Oportunidad (IOI)
+		lineageTag: d3d478b8-4844-58f7-aa6f-6c6cdcc2d622
+
+	measure 'Top 8 Distritos — Área Libre P90 (km²)' = VAR v = [Área Libre P90 Distrito (km²)] RETURN IF(ISBLANK(v) || v <= 0, BLANK(), IF(RANKX(ALLSELECTED(Dim_Distrito[Distrito_Completo]), [Área Libre P90 Distrito (km²)], , DESC, Dense) <= 8, v, BLANK()))
+		formatString: #,##0.0
+		displayFolder: 03. Índice de Oportunidad (IOI)
+		lineageTag: 753828c1-1f15-52e7-9b20-366b2ecf1340
+
+	measure 'Top 8 Distritos — Área P90 (km²)' = VAR v = [Área Muy Alta >=P90 (km²)] RETURN IF(ISBLANK(v) || v <= 0, BLANK(), IF(RANKX(ALLSELECTED(Dim_Distrito[Distrito_Completo]), [Área Muy Alta >=P90 (km²)], , DESC, Dense) <= 8, v, BLANK()))
+		formatString: #,##0.0
+		displayFolder: 03. Índice de Oportunidad (IOI)
+		lineageTag: b810bbc1-7d45-53ed-a310-830330a5405b
+
+	measure 'Celdas Evaluadas (2.5 km)' = COUNTROWS(Fact_Grilla_Multimineral)
+		formatString: #,##0
+		displayFolder: 04. Convergencia Multimineral
+		lineageTag: 097cca4d-5e8c-5962-902a-2cd69831c8ec
+
+	measure 'Celdas Multiminerales (>=3 en P90)' = CALCULATE(COUNTROWS(Fact_Grilla_Multimineral), Fact_Grilla_Multimineral[Conteo_Minerales_P90] >= 3)
+		formatString: #,##0
+		displayFolder: 04. Convergencia Multimineral
+		lineageTag: 479c1bb0-1475-5183-84a3-0e0880f4d694
+
+	measure 'Celdas Polimetálicas (>=2 en P90)' = CALCULATE(COUNTROWS(Fact_Grilla_Multimineral), Fact_Grilla_Multimineral[Conteo_Minerales_P90] >= 2)
+		formatString: #,##0
+		displayFolder: 04. Convergencia Multimineral
+		lineageTag: 26b9ca87-7ab0-57b4-9f99-dcecd311be56
+
+	measure 'Celdas Greenfield en P90' = CALCULATE(COUNTROWS(Fact_Grilla_Multimineral), Fact_Grilla_Multimineral[Es_Oportunidad_Greenfield] = "Sí")
+		formatString: #,##0
+		displayFolder: 04. Convergencia Multimineral
+		lineageTag: af4b8894-9837-5e2e-b506-6cd8aec1db87
+
+	measure 'Minerales P90 en Celda' = MAX(Fact_Grilla_Multimineral[Conteo_Minerales_P90])
+		formatString: #,##0
+		displayFolder: 04. Convergencia Multimineral
+		lineageTag: 3f478e66-45cf-56a8-af2d-0d8105d65457
+
+	measure 'Índice Multimineral Promedio' = AVERAGE(Fact_Grilla_Multimineral[Indice_Multimineral])
+		formatString: 0.000
+		displayFolder: 04. Convergencia Multimineral
+		lineageTag: cd49aae7-0e28-5841-b83e-024cd8ec63e7
+
+	measure 'Correlación Promedio Pares' = AVERAGE(Fact_Correlacion_Minerales[Correlacion_Pearson])
+		formatString: 0.00
+		displayFolder: 04. Convergencia Multimineral
+		lineageTag: 92e7404a-830d-570d-975f-f1a35167c0ff
+
+	measure 'Concesiones en Zona Alta' = DISTINCTCOUNT(Fact_Catastro_Prospectividad[CODIGOU])
+		formatString: #,##0
+		displayFolder: 05. Competencia y Catastro
+		lineageTag: 6b4950dc-94d6-513d-8ad7-19f9bdc603e1
+
+	measure 'Hectáreas Concesionadas en P90' = VAR v = SUM(Fact_Catastro_Prospectividad[Area_En_P90_ha]) RETURN IF(v > 0, v, BLANK())
+		formatString: #,##0
+		displayFolder: 05. Competencia y Catastro
+		lineageTag: 73fc0eea-4cb8-583d-b2be-dec0144e27a0
+
+	measure 'Empresas Mineras Activas' = CALCULATE(DISTINCTCOUNT(Fact_Catastro_Prospectividad[Titular]), Fact_Catastro_Prospectividad[Tipo_Titular] = "Empresa Minera / Corporativo")
+		formatString: #,##0
+		displayFolder: 05. Competencia y Catastro
+		lineageTag: cc675fd3-9019-525f-b08f-17a72dc9a282
+
+	measure 'Top 8 Titulares Mineros (ha P90)' = VAR v = CALCULATE([Hectáreas Concesionadas en P90], Fact_Catastro_Prospectividad[Tipo_Titular] <> "Entidad Pública / Infraestructura") RETURN IF(ISBLANK(v) || v <= 0, BLANK(), IF(RANKX(ALLSELECTED(Fact_Catastro_Prospectividad[Titular]), CALCULATE([Hectáreas Concesionadas en P90], Fact_Catastro_Prospectividad[Tipo_Titular] <> "Entidad Pública / Infraestructura"), , DESC, Dense) <= 8, v, BLANK()))
+		formatString: #,##0
+		displayFolder: 05. Competencia y Catastro
+		lineageTag: 05549781-fe02-5382-890e-8a2eb90f60cd
+
+	measure 'Proyectos Mineros Evaluados' = DISTINCTCOUNT(Fact_Proyectos_Mineros[COD_YACMIN])
+		formatString: #,##0
+		displayFolder: 06. Cartera MINEM 2026
+		lineageTag: 0b9561ed-ae09-5e64-93dc-9852195ca0f1
+
+	measure 'Proyectos en Anomalía P90' = CALCULATE(DISTINCTCOUNT(Fact_Proyectos_Mineros[COD_YACMIN]), Fact_Proyectos_Mineros[En_Anomalia_P90] = "Sí")
+		formatString: #,##0
+		displayFolder: 06. Cartera MINEM 2026
+		lineageTag: 9ea0a62b-4faf-5544-8557-db2e360ff56c
+
+	measure '% Proyectos Validados por IA' = DIVIDE([Proyectos en Anomalía P90], [Proyectos Mineros Evaluados], 0)
+		formatString: 0.0%
+		displayFolder: 06. Cartera MINEM 2026
+		lineageTag: 7b64b969-8c79-5f08-86ba-01b23675f78b
+
+	measure 'Score IA Proyecto' = MAX(Fact_Proyectos_Mineros[Max_Score_IA])
+		formatString: 0.0%
+		displayFolder: 06. Cartera MINEM 2026
+		lineageTag: 9710f2ca-42ef-51c1-abce-7df877aca157
+
+	measure 'Inversión Cartera 2025-26 (US$ M)' = SUM(Fact_Proyectos_Mineros[Inversion_25_26_MUSD])
+		formatString: $#,##0.0
+		displayFolder: 06. Cartera MINEM 2026
+		lineageTag: 6deab299-8dad-5142-a3b9-73952e932a78
+
+	measure 'Exploración Cartera 2025-26 (US$ M)' = SUM(Fact_Proyectos_Mineros[Exploracion_25_26_MUSD])
+		formatString: $#,##0.0
+		displayFolder: 06. Cartera MINEM 2026
+		lineageTag: a17bbe15-cff6-5d5a-9b5d-44f4934fcf2e
+
+	measure 'Título Dinámico Filtro' = "INGEMMET IA · " & SELECTEDVALUE(Dim_Mineral[Nombre_Mineral], "14 Modelos Oficiales") & " · " & SELECTEDVALUE(Dim_Departamento[Departamento], "14 Departamentos")
+		formatString: @
+		displayFolder: 01. Resumen y Favorabilidad
+		lineageTag: 021e2dc0-8e67-5bee-b302-91e093bec8f9
+
+	column _Dummy
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 2915eb41-ab4d-561f-9371-374aae264b56
+		sourceColumn: [Value]
+
+	partition '_Medidas' = calculated
+		mode: import
+		source = { "" }

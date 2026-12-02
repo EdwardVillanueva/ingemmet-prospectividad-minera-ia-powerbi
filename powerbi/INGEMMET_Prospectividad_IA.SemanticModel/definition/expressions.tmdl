@@ -1,0 +1,6 @@
+expression DataFolder = "C:\ingemmet-prospectividad-minera-ia-powerbi\data\output" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 1211a10d-af33-54da-aa35-3db890633dc1
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text

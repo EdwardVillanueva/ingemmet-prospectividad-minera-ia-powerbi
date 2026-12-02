@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "INGEMMET_Prospectividad_IA"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "824fcdf0-8fe6-40c7-80e2-de2243f2d3d8"
+  }
+}

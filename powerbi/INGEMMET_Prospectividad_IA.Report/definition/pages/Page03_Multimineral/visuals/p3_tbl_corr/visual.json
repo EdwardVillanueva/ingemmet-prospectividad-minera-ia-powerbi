@@ -1,0 +1,247 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "p3_tbl_corr",
+  "position": {
+    "x": 644,
+    "y": 446,
+    "z": 1200,
+    "height": 242,
+    "width": 620,
+    "tabOrder": 1200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Correlacion_Minerales"
+                    }
+                  },
+                  "Property": "Mineral_A_Nombre"
+                }
+              },
+              "queryRef": "Fact_Correlacion_Minerales.Mineral_A_Nombre",
+              "displayName": "Mineral A"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Correlacion_Minerales"
+                    }
+                  },
+                  "Property": "Mineral_B_Nombre"
+                }
+              },
+              "queryRef": "Fact_Correlacion_Minerales.Mineral_B_Nombre",
+              "displayName": "Mineral B"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Correlacion_Minerales"
+                    }
+                  },
+                  "Property": "Correlacion_Pearson"
+                }
+              },
+              "queryRef": "Fact_Correlacion_Minerales.Correlacion_Pearson",
+              "displayName": "Correlación"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Correlacion_Minerales"
+                    }
+                  },
+                  "Property": "Celdas_Coincidencia_P85"
+                }
+              },
+              "queryRef": "Fact_Correlacion_Minerales.Celdas_Coincidencia_P85",
+              "displayName": "Celdas P85"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Correlacion_Minerales"
+                    }
+                  },
+                  "Property": "Sinergia_Nivel"
+                }
+              },
+              "queryRef": "Fact_Correlacion_Minerales.Sinergia_Nivel",
+              "displayName": "Sinergia"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Fact_Correlacion_Minerales"
+                  }
+                },
+                "Property": "Correlacion_Pearson"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sinergias Polimetálicas: Correlación entre Pares de Minerales (8×8)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "cb3cc402-4168-5ff0-b",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fact_Correlacion_Minerales"
+              }
+            },
+            "Property": "Sinergia_Nivel"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "t",
+              "Entity": "Fact_Correlacion_Minerales",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "t"
+                              }
+                            },
+                            "Property": "Sinergia_Nivel"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Autocorrelación (1.00)'"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

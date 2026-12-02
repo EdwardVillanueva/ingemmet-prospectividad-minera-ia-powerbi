@@ -1,0 +1,24 @@
+# Entornos Python y caché
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Datos crudos e intermedios pesados (se regeneran con scripts/01 y scripts/02)
+data/raw/
+data/extracted/
+data/vectors/
+
+# Artefactos locales y caché binaria de Power BI Desktop
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Sistema operativo / IDE
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

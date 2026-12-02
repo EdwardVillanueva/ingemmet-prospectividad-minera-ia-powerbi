@@ -1,0 +1,84 @@
+table Fact_Oportunidad_Territorial
+	lineageTag: 0e577489-da76-52de-9fdd-d025b4b8ebe4
+
+	column Departamento
+		dataType: string
+		isHidden
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		lineageTag: 94f3322a-0fe2-5d9b-82ec-86518d2db9b2
+		sourceColumn: Departamento
+
+	column Mineral_ID
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 0ccdca27-5e11-5586-9ba6-ea2f1a37b3bd
+		sourceColumn: Mineral_ID
+
+	column Umbral
+		dataType: string
+		summarizeBy: none
+		lineageTag: cb169a7e-6b9b-5214-bb96-a6e17b4b7a2e
+		sourceColumn: Umbral
+
+	column Area_Total_Zona_km2
+		dataType: double
+		summarizeBy: sum
+		lineageTag: 444f2978-bcd7-5d78-ae73-f04d2396028c
+		sourceColumn: Area_Total_Zona_km2
+
+	column Area_Concesionada_Vigente_km2
+		dataType: double
+		summarizeBy: sum
+		lineageTag: bfb90b65-0ade-5ebe-aeab-a41abdd84ead
+		sourceColumn: Area_Concesionada_Vigente_km2
+
+	column Area_Concesion_Y_ANP_km2
+		dataType: double
+		summarizeBy: sum
+		lineageTag: e6019582-b1d4-519b-b3dc-b876cb9a91cf
+		sourceColumn: Area_Concesion_Y_ANP_km2
+
+	column Area_ANP_Restringida_Sin_Concesion_km2
+		dataType: double
+		summarizeBy: sum
+		lineageTag: 5acdef01-e1bf-5afb-a771-eb26950c5da4
+		sourceColumn: Area_ANP_Restringida_Sin_Concesion_km2
+
+	column Area_Libre_Oportunidad_km2
+		dataType: double
+		summarizeBy: sum
+		lineageTag: 142f5f55-d9b0-5aab-8171-da3c1a21cc4b
+		sourceColumn: Area_Libre_Oportunidad_km2
+
+	column Pct_Libre
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 5b384de3-e1b3-546c-a5b0-f18807498381
+		sourceColumn: Pct_Libre
+
+	column Pct_Concesionado
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: e4bc8753-311b-5537-96da-a8b7830de1af
+		sourceColumn: Pct_Concesionado
+
+	column Pct_Restringido_ANP
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: cc2cf4f8-c250-506d-91da-806198f2dfea
+		sourceColumn: Pct_Restringido_ANP
+
+	partition 'Fact_Oportunidad_Territorial' = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\Fact_Oportunidad_Territorial.csv"), [Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				TypedTable = Table.TransformColumnTypes(PromotedHeaders, {{"Departamento", type text}, {"Mineral_ID", type text}, {"Umbral", type text}, {"Area_Total_Zona_km2", type number}, {"Area_Concesionada_Vigente_km2", type number}, {"Area_Concesion_Y_ANP_km2", type number}, {"Area_ANP_Restringida_Sin_Concesion_km2", type number}, {"Area_Libre_Oportunidad_km2", type number}, {"Pct_Libre", type number}, {"Pct_Concesionado", type number}, {"Pct_Restringido_ANP", type number}}, "en-US")
+			in
+				TypedTable

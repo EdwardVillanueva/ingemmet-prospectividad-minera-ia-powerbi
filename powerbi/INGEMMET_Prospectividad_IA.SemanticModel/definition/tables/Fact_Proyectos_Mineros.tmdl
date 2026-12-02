@@ -1,0 +1,294 @@
+table Fact_Proyectos_Mineros
+	lineageTag: 791b2a66-68db-5255-a197-d00174c743bd
+
+	column COD_YACMIN
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: e397c1b2-0728-5acb-94f2-81c1eb489f1d
+		sourceColumn: COD_YACMIN
+
+	column Unidad
+		dataType: string
+		summarizeBy: none
+		lineageTag: b4a59cdb-e711-564b-b74c-b703a04feb7a
+		sourceColumn: Unidad
+
+	column Tipo_Registro
+		dataType: string
+		summarizeBy: none
+		lineageTag: c6bcde17-a294-5c79-9638-8d917934cfeb
+		sourceColumn: Tipo_Registro
+
+	column Estado_Proyecto
+		dataType: string
+		summarizeBy: none
+		lineageTag: 0b38bb18-1226-552b-b92e-5af2200c70cc
+		sourceColumn: Estado_Proyecto
+
+	column Etapa_Inversion
+		dataType: string
+		summarizeBy: none
+		lineageTag: b30037d2-5868-5e28-92ec-c48915abded2
+		sourceColumn: Etapa_Inversion
+
+	column Categoria
+		dataType: string
+		summarizeBy: none
+		lineageTag: 17d6ec5a-2e75-524c-bb53-05762bde9b06
+		sourceColumn: Categoria
+
+	column Tipo_Yacimiento
+		dataType: string
+		summarizeBy: none
+		lineageTag: e9f4483c-dec5-57b2-a3b5-d20f2eddfdab
+		sourceColumn: Tipo_Yacimiento
+
+	column Franja_Metalogenetica
+		dataType: string
+		summarizeBy: none
+		lineageTag: 0e071d8a-7cec-5672-be0f-86dda33b0fc2
+		sourceColumn: Franja_Metalogenetica
+
+	column UBIGEO
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 16c2ef7d-dae0-53a0-9983-0459c56234bc
+		sourceColumn: UBIGEO
+
+	column Departamento
+		dataType: string
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		lineageTag: c8401261-4193-5455-9639-1becfcafdaeb
+		sourceColumn: Departamento
+
+	column Provincia
+		dataType: string
+		dataCategory: County
+		summarizeBy: none
+		lineageTag: 567f86c6-5226-5eb2-92ec-14eb58dea934
+		sourceColumn: Provincia
+
+	column Distrito
+		dataType: string
+		dataCategory: City
+		summarizeBy: none
+		lineageTag: f6e83422-c020-5410-b2fc-590293f9443f
+		sourceColumn: Distrito
+
+	column Elemento_Principal
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: e88573aa-ef35-5884-abac-ef13bda8888e
+		sourceColumn: Elemento_Principal
+
+	column Metales_Principales
+		dataType: string
+		summarizeBy: none
+		lineageTag: a37a2831-1e68-508d-9c9f-c4ffb2f0921f
+		sourceColumn: Metales_Principales
+
+	column Elementos_Acompanantes
+		dataType: string
+		summarizeBy: none
+		lineageTag: 313b61bc-4486-573f-baaa-8db44d0c61dc
+		sourceColumn: Elementos_Acompanantes
+
+	column Cartera_Proy
+		dataType: string
+		summarizeBy: none
+		lineageTag: 899916d4-9f52-5a94-9207-9cfdaa13b2aa
+		sourceColumn: Cartera_Proy
+
+	column Inv_2025_MUSD
+		dataType: double
+		formatString: $#,##0.0
+		summarizeBy: sum
+		lineageTag: 08e8d824-3be5-5d7e-9cda-0d5e1d9caee0
+		sourceColumn: Inv_2025_MUSD
+
+	column Inv_2026_MUSD
+		dataType: double
+		formatString: $#,##0.0
+		summarizeBy: sum
+		lineageTag: 0cb67d17-0283-5a51-8ebf-d87d4e3f3bb7
+		sourceColumn: Inv_2026_MUSD
+
+	column Inversion_25_26_MUSD
+		dataType: double
+		formatString: $#,##0.0
+		summarizeBy: sum
+		lineageTag: 264ff34e-2354-523c-912c-38357bc4cf83
+		sourceColumn: Inversion_25_26_MUSD
+
+	column Exp_2025_MUSD
+		dataType: double
+		formatString: $#,##0.0
+		summarizeBy: sum
+		lineageTag: 4c140fe8-be99-5e77-a87d-aee82402a57b
+		sourceColumn: Exp_2025_MUSD
+
+	column Exp_2026_MUSD
+		dataType: double
+		formatString: $#,##0.0
+		summarizeBy: sum
+		lineageTag: bc561594-ff9c-5cf4-8961-ca3d6f09e913
+		sourceColumn: Exp_2026_MUSD
+
+	column Exploracion_25_26_MUSD
+		dataType: double
+		formatString: $#,##0.0
+		summarizeBy: sum
+		lineageTag: ccd049fa-b70a-50a3-8a15-9221ab2f5456
+		sourceColumn: Exploracion_25_26_MUSD
+
+	column Latitud
+		dataType: double
+		dataCategory: Latitude
+		summarizeBy: none
+		lineageTag: 735412ea-d1ba-5cc4-9cdd-db6902a6e829
+		sourceColumn: Latitud
+
+	column Longitud
+		dataType: double
+		dataCategory: Longitude
+		summarizeBy: none
+		lineageTag: 96dfa0a9-e7a2-5397-9381-d66d81f18b43
+		sourceColumn: Longitud
+
+	column Score_Au_IRD
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 4ed3f1ed-8b60-56f3-82f5-500a60ec1b4f
+		sourceColumn: Score_Au_IRD
+
+	column Score_Co
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: a811d3e6-20e2-530f-ac65-11e5bf956310
+		sourceColumn: Score_Co
+
+	column Score_Ni
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 274b910e-5a68-5c4d-9924-64a65e57ffff
+		sourceColumn: Score_Ni
+
+	column Score_TREO
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: d16b43b4-9f60-5659-b54c-e5995b56f700
+		sourceColumn: Score_TREO
+
+	column Score_U
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: a325743b-e375-5350-be8b-0a19f98a4d90
+		sourceColumn: Score_U
+
+	column Score_As
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 6de04b00-880e-583f-9491-447b40f9b7e9
+		sourceColumn: Score_As
+
+	column Score_VMS
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 8e2a31fa-0567-5344-8fae-c9620dc1f37b
+		sourceColumn: Score_VMS
+
+	column Score_IOCG
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 49c9d40e-99dd-5477-9d1e-c36ff0b3ae50
+		sourceColumn: Score_IOCG
+
+	column Score_Li_Sur
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 9620d8c3-4230-5acd-b25c-24c412d99cf9
+		sourceColumn: Score_Li_Sur
+
+	column Score_W_Norte
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 0a8369fb-a2f5-5092-8810-6b41268d7d08
+		sourceColumn: Score_W_Norte
+
+	column Score_Sn_Norte
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 10a39c3c-fa41-5957-941b-6f3891deb830
+		sourceColumn: Score_Sn_Norte
+
+	column Score_Mo_Norte
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: a83dd666-ec64-5c1f-b16a-f95bc79d25a0
+		sourceColumn: Score_Mo_Norte
+
+	column Score_Li_Norte
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 579924ce-696a-583f-a4ab-c659afb2ef0f
+		sourceColumn: Score_Li_Norte
+
+	column Score_Cu_Norte
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: ded859b8-cc76-5c19-92d0-a8460e23852b
+		sourceColumn: Score_Cu_Norte
+
+	column Max_Score_IA
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 64d97d9f-4c64-533d-a9b2-4591de6f5ffa
+		sourceColumn: Max_Score_IA
+
+	column Mineral_IA_Dominante
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 48b3029e-1d59-5682-8804-ae4aa3ddc979
+		sourceColumn: Mineral_IA_Dominante
+
+	column Mineral_IA_Nombre
+		dataType: string
+		summarizeBy: none
+		lineageTag: f9ca51a5-0ca1-5716-86ab-f0a49f1d83e5
+		sourceColumn: Mineral_IA_Nombre
+
+	column En_Anomalia_P90
+		dataType: string
+		summarizeBy: none
+		lineageTag: b55f5ad4-c667-5119-919b-1d49d9e19f1f
+		sourceColumn: En_Anomalia_P90
+
+	partition 'Fact_Proyectos_Mineros' = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\Fact_Proyectos_Mineros.csv"), [Delimiter=",", Columns=42, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				TypedTable = Table.TransformColumnTypes(PromotedHeaders, {{"COD_YACMIN", Int64.Type}, {"Unidad", type text}, {"Tipo_Registro", type text}, {"Estado_Proyecto", type text}, {"Etapa_Inversion", type text}, {"Categoria", type text}, {"Tipo_Yacimiento", type text}, {"Franja_Metalogenetica", type text}, {"UBIGEO", type text}, {"Departamento", type text}, {"Provincia", type text}, {"Distrito", type text}, {"Elemento_Principal", type text}, {"Metales_Principales", type text}, {"Elementos_Acompanantes", type text}, {"Cartera_Proy", type text}, {"Inv_2025_MUSD", type number}, {"Inv_2026_MUSD", type number}, {"Inversion_25_26_MUSD", type number}, {"Exp_2025_MUSD", type number}, {"Exp_2026_MUSD", type number}, {"Exploracion_25_26_MUSD", type number}, {"Latitud", type number}, {"Longitud", type number}, {"Score_Au_IRD", type number}, {"Score_Co", type number}, {"Score_Ni", type number}, {"Score_TREO", type number}, {"Score_U", type number}, {"Score_As", type number}, {"Score_VMS", type number}, {"Score_IOCG", type number}, {"Score_Li_Sur", type number}, {"Score_W_Norte", type number}, {"Score_Sn_Norte", type number}, {"Score_Mo_Norte", type number}, {"Score_Li_Norte", type number}, {"Score_Cu_Norte", type number}, {"Max_Score_IA", type number}, {"Mineral_IA_Dominante", type text}, {"Mineral_IA_Nombre", type text}, {"En_Anomalia_P90", type text}}, "en-US")
+			in
+				TypedTable

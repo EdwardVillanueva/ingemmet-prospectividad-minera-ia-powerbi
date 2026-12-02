@@ -1,0 +1,70 @@
+table Fact_Correlacion_Minerales
+	lineageTag: f0067ffb-88c2-5c48-bb42-7b0d53448ae6
+
+	column Mineral_A
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: ad2bfa6f-446f-51de-8656-990404765915
+		sourceColumn: Mineral_A
+
+	column Mineral_A_Nombre
+		dataType: string
+		summarizeBy: none
+		lineageTag: 4b6fce78-6b2d-5e15-9a47-a4701cdd84c2
+		sourceColumn: Mineral_A_Nombre
+
+	column Mineral_B
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 50e6a781-b930-5dc2-80f1-60d13594d386
+		sourceColumn: Mineral_B
+
+	column Mineral_B_Nombre
+		dataType: string
+		summarizeBy: none
+		lineageTag: 527ef2ba-5598-52f9-a2cc-da0c03304faa
+		sourceColumn: Mineral_B_Nombre
+
+	column Correlacion_Pearson
+		dataType: double
+		formatString: 0.00
+		summarizeBy: none
+		lineageTag: 4820963e-e56e-5f4d-8a47-cebfcd67a001
+		sourceColumn: Correlacion_Pearson
+
+	column Celdas_Coincidencia_P85
+		dataType: int64
+		summarizeBy: sum
+		lineageTag: 17106443-7a4a-5a19-93f6-93f8b2b72f83
+		sourceColumn: Celdas_Coincidencia_P85
+
+	column Celdas_Coincidencia_P90
+		dataType: int64
+		summarizeBy: sum
+		lineageTag: de0e6a24-938a-52d8-8537-e215ec961d0a
+		sourceColumn: Celdas_Coincidencia_P90
+
+	column Pct_Solapamiento_P85
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 062a0d3e-4b7d-53c1-bf88-32dcd8690c8e
+		sourceColumn: Pct_Solapamiento_P85
+
+	column Sinergia_Nivel
+		dataType: string
+		summarizeBy: none
+		lineageTag: 04d780b3-d523-5737-a6ba-4c2c482bbe14
+		sourceColumn: Sinergia_Nivel
+
+	partition 'Fact_Correlacion_Minerales' = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\Fact_Correlacion_Minerales.csv"), [Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				TypedTable = Table.TransformColumnTypes(PromotedHeaders, {{"Mineral_A", type text}, {"Mineral_A_Nombre", type text}, {"Mineral_B", type text}, {"Mineral_B_Nombre", type text}, {"Correlacion_Pearson", type number}, {"Celdas_Coincidencia_P85", Int64.Type}, {"Celdas_Coincidencia_P90", Int64.Type}, {"Pct_Solapamiento_P85", type number}, {"Sinergia_Nivel", type text}}, "en-US")
+			in
+				TypedTable

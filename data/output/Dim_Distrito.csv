@@ -1,0 +1,631 @@
+﻿UBIGEO,Departamento,Provincia,Distrito,Distrito_Completo,Region_Natural,Area_Distrito_km2,Latitud,Longitud
+020102,Áncash,Huaraz,Cochabamba,Cochabamba — Áncash,Sierra,138.4908,-9.463798,-77.847721
+020103,Áncash,Huaraz,Colcabamba,Colcabamba — Áncash,Sierra,52.0988,-9.58448,-77.812933
+020104,Áncash,Huaraz,Huanchay,Huanchay — Áncash,Sierra,209.1876,-9.732998,-77.819462
+020109,Áncash,Huaraz,Pampas Grande,Pampas Grande — Áncash,Sierra,352.2793,-9.652004,-77.885823
+020110,Áncash,Huaraz,Pariacoto,Pariacoto — Áncash,Costa,168.3839,-9.46979,-77.755596
+020202,Áncash,Aija,Coris,Coris — Áncash,Sierra,259.4234,-9.80198,-77.822171
+020503,Áncash,Bolognesi,Antonio Raymondi,Antonio Raymondi — Áncash,Sierra,122.0465,-10.203942,-77.485616
+020505,Áncash,Bolognesi,Cajacay,Cajacay — Áncash,Sierra,185.3418,-10.205901,-77.327684
+020506,Áncash,Bolognesi,Canis,Canis — Áncash,Sierra,20.7462,-10.333885,-77.190292
+020507,Áncash,Bolognesi,Colquioc,Colquioc — Áncash,Costa,305.3939,-10.298515,-77.583522
+020510,Áncash,Bolognesi,Huayllacayan,Huayllacayan — Áncash,Sierra,117.5825,-10.247999,-77.415091
+020512,Áncash,Bolognesi,Mangas,Mangas — Áncash,Sierra,126.0996,-10.373825,-77.128178
+020514,Áncash,Bolognesi,San Miguel de Corpanqui,San Miguel de Corpanqui — Áncash,Sierra,42.7453,-10.293227,-77.206401
+020801,Áncash,Casma,Casma,Casma — Áncash,Costa,1210.5052,-9.497799,-78.233668
+020802,Áncash,Casma,Buena Vista Alta,Buena Vista Alta — Áncash,Costa,481.4738,-9.373182,-78.116188
+020803,Áncash,Casma,Comandante Noel,Comandante Noel — Áncash,Costa,219.0629,-9.508954,-78.342849
+020804,Áncash,Casma,Yautan,Yautan — Áncash,Costa,366.0312,-9.507544,-78.040426
+020901,Áncash,Corongo,Corongo,Corongo — Áncash,Sierra,151.9299,-8.545298,-77.935265
+020902,Áncash,Corongo,Aco,Aco — Áncash,Sierra,57.5611,-8.518005,-77.883393
+020903,Áncash,Corongo,Bambas,Bambas — Áncash,Sierra,154.1122,-8.602056,-78.056711
+020904,Áncash,Corongo,Cusca,Cusca — Áncash,Sierra,426.583,-8.526011,-77.783897
+020905,Áncash,Corongo,La Pampa,La Pampa — Áncash,Sierra,94.8343,-8.68675,-77.919852
+020906,Áncash,Corongo,Yanac,Yanac — Áncash,Sierra,46.878,-8.621995,-77.852806
+020907,Áncash,Corongo,Yupan,Yupan — Áncash,Sierra,85.0625,-8.63527,-77.962547
+021101,Áncash,Huarmey,Huarmey,Huarmey — Áncash,Costa,2913.8764,-10.212149,-77.885924
+021102,Áncash,Huarmey,Cochapeti,Cochapeti — Áncash,Sierra,98.6482,-9.980065,-77.69583
+021103,Áncash,Huarmey,Culebras,Culebras — Áncash,Costa,631.6078,-9.842026,-78.086335
+021104,Áncash,Huarmey,Huayan,Huayan — Áncash,Sierra,113.2591,-9.90561,-77.760874
+021105,Áncash,Huarmey,Malvas,Malvas — Áncash,Sierra,167.9229,-9.91709,-77.667098
+021202,Áncash,Huaylas,Huallanca,Huallanca — Áncash,Sierra,195.4733,-8.795218,-77.898386
+021206,Áncash,Huaylas,Pamparomas,Pamparomas — Áncash,Sierra,501.0093,-9.119977,-77.966291
+021208,Áncash,Huaylas,Santa Cruz,Santa Cruz — Áncash,Sierra,359.8761,-8.908718,-77.712482
+021210,Áncash,Huaylas,Yuracmarca,Yuracmarca — Áncash,Sierra,548.0217,-8.767733,-77.725884
+021401,Áncash,Ocros,Ocros,Ocros — Áncash,Sierra,226.4279,-10.397701,-77.383204
+021402,Áncash,Ocros,Acas,Acas — Áncash,Sierra,255.0595,-10.501894,-77.339014
+021403,Áncash,Ocros,Cajamarquilla,Cajamarquilla — Áncash,Sierra,78.674,-10.321892,-77.24992
+021404,Áncash,Ocros,Carhuapampa,Carhuapampa — Áncash,Sierra,106.6395,-10.498312,-77.217176
+021405,Áncash,Ocros,Cochas,Cochas — Áncash,Costa,411.5261,-10.656908,-77.482599
+021406,Áncash,Ocros,Congas,Congas — Áncash,Sierra,109.0956,-10.321214,-77.421375
+021407,Áncash,Ocros,Llipa,Llipa — Áncash,Sierra,31.4941,-10.384549,-77.202076
+021408,Áncash,Ocros,San Cristobal de Rajan,San Cristobal de Rajan — Áncash,Sierra,70.6567,-10.408892,-77.228449
+021409,Áncash,Ocros,San Pedro,San Pedro — Áncash,Sierra,534.9241,-10.478955,-77.581043
+021410,Áncash,Ocros,Santiago de Chilcas,Santiago de Chilcas — Áncash,Sierra,88.778,-10.463256,-77.387474
+021501,Áncash,Pallasca,Cabana,Cabana — Áncash,Sierra,144.9382,-8.409715,-77.949363
+021502,Áncash,Pallasca,Bolognesi,Bolognesi — Áncash,Sierra,81.988,-8.340884,-78.060227
+021503,Áncash,Pallasca,Conchucos,Conchucos — Áncash,Sierra,580.3479,-8.26041,-77.719733
+021504,Áncash,Pallasca,Huacaschuque,Huacaschuque — Áncash,Sierra,13.5872,-8.302905,-77.995016
+021505,Áncash,Pallasca,Huandoval,Huandoval — Áncash,Sierra,115.7228,-8.328679,-77.959239
+021506,Áncash,Pallasca,Lacabamba,Lacabamba — Áncash,Sierra,63.6274,-8.26152,-77.909804
+021507,Áncash,Pallasca,Llapo,Llapo — Áncash,Sierra,29.2837,-8.514,-78.040302
+021508,Áncash,Pallasca,Pallasca,Pallasca — Áncash,Sierra,110.5081,-8.261514,-77.9976
+021509,Áncash,Pallasca,Pampas,Pampas — Áncash,Sierra,440.5956,-8.159382,-77.812785
+021510,Áncash,Pallasca,Santa Rosa,Santa Rosa — Áncash,Sierra,290.6635,-8.57204,-78.141932
+021511,Áncash,Pallasca,Tauca,Tauca — Áncash,Sierra,199.1823,-8.441636,-78.064994
+021601,Áncash,Pomabamba,Pomabamba,Pomabamba — Áncash,Sierra,344.4416,-8.788796,-77.492179
+021603,Áncash,Pomabamba,Parobamba,Parobamba — Áncash,Sierra,339.1166,-8.614683,-77.39602
+021703,Áncash,Recuay,Cotaparaco,Cotaparaco — Áncash,Sierra,175.2295,-9.943712,-77.54508
+021704,Áncash,Recuay,Huayllapampa,Huayllapampa — Áncash,Sierra,111.1084,-10.066817,-77.528666
+021705,Áncash,Recuay,Llacllin,Llacllin — Áncash,Sierra,96.0264,-10.136757,-77.563982
+021706,Áncash,Recuay,Marca,Marca — Áncash,Sierra,182.7246,-10.071662,-77.452314
+021708,Áncash,Recuay,Pararin,Pararin — Áncash,Sierra,259.3116,-10.120108,-77.647004
+021709,Áncash,Recuay,Tapacocha,Tapacocha — Áncash,Sierra,78.3124,-9.99402,-77.525362
+021801,Áncash,Santa,Chimbote,Chimbote — Áncash,Costa,1448.9403,-8.899971,-78.408447
+021802,Áncash,Santa,Cáceres del Perú,Cáceres del Perú — Áncash,Costa,529.243,-8.963609,-78.065508
+021803,Áncash,Santa,Coishco,Coishco — Áncash,Costa,8.4938,-9.028728,-78.618182
+021804,Áncash,Santa,Macate,Macate — Áncash,Sierra,588.1478,-8.79647,-78.124055
+021805,Áncash,Santa,Moro,Moro — Áncash,Costa,357.6805,-9.159229,-78.126368
+021806,Áncash,Santa,Nepeña,Nepeña — Áncash,Costa,458.004,-9.125565,-78.277194
+021807,Áncash,Santa,Samanco,Samanco — Áncash,Costa,149.7452,-9.272579,-78.444638
+021808,Áncash,Santa,Santa,Santa — Áncash,Costa,40.9764,-8.991713,-78.618868
+021809,Áncash,Santa,Nuevo Chimbote,Nuevo Chimbote — Áncash,Costa,401.9092,-9.117848,-78.460251
+021901,Áncash,Sihuas,Sihuas,Sihuas — Áncash,Sierra,46.0742,-8.541065,-77.612429
+021902,Áncash,Sihuas,Acobamba,Acobamba — Áncash,Sierra,150.5043,-8.296213,-77.570329
+021903,Áncash,Sihuas,Alfonso Ugarte,Alfonso Ugarte — Áncash,Sierra,89.1985,-8.473287,-77.481472
+021904,Áncash,Sihuas,Cashapampa,Cashapampa — Áncash,Sierra,69.6778,-8.583801,-77.660319
+021905,Áncash,Sihuas,Chingalpo,Chingalpo — Áncash,Sierra,173.6789,-8.366822,-77.643043
+021906,Áncash,Sihuas,Huayllabamba,Huayllabamba — Áncash,Sierra,276.9094,-8.501654,-77.515452
+021907,Áncash,Sihuas,Quiches,Quiches — Áncash,Sierra,148.4365,-8.393738,-77.501893
+021908,Áncash,Sihuas,Ragash,Ragash — Áncash,Sierra,209.0619,-8.464346,-77.67487
+021909,Áncash,Sihuas,San Juan,San Juan — Áncash,Sierra,211.5782,-8.669127,-77.626334
+021910,Áncash,Sihuas,Sicsibamba,Sicsibamba — Áncash,Sierra,82.545,-8.636631,-77.532598
+022002,Áncash,Yungay,Cascapara,Cascapara — Áncash,Sierra,137.1523,-9.32452,-77.835711
+022005,Áncash,Yungay,Quillo,Quillo — Áncash,Costa,371.4135,-9.331746,-77.97308
+030101,Apurímac,Abancay,Abancay,Abancay — Apurímac,Sierra,286.6982,-13.632836,-72.8547
+030103,Apurímac,Abancay,Circa,Circa — Apurímac,Sierra,634.5588,-13.974618,-72.85114
+030104,Apurímac,Abancay,Curahuasi,Curahuasi — Apurímac,Sierra,860.4411,-13.634084,-72.572887
+030105,Apurímac,Abancay,Huanipaca,Huanipaca — Apurímac,Sierra,427.2737,-13.47891,-72.986838
+030106,Apurímac,Abancay,Lambrama,Lambrama — Apurímac,Sierra,525.9175,-13.825145,-72.775785
+030107,Apurímac,Abancay,Pichirhua,Pichirhua — Apurímac,Sierra,373.8891,-13.776308,-73.04721
+030108,Apurímac,Abancay,San Pedro de Cachora,San Pedro de Cachora — Apurímac,Sierra,118.0033,-13.487246,-72.799377
+030109,Apurímac,Abancay,Tamburco,Tamburco — Apurímac,Sierra,54.5965,-13.587435,-72.866241
+030204,Apurímac,Andahuaylas,Huancarama,Huancarama — Apurímac,Sierra,156.3462,-13.645859,-73.031155
+030208,Apurímac,Andahuaylas,Pacobamba,Pacobamba — Apurímac,Sierra,259.4281,-13.52683,-73.10473
+030301,Apurímac,Antabamba,Antabamba,Antabamba — Apurímac,Sierra,602.9183,-14.518025,-72.746294
+030303,Apurímac,Antabamba,Huaquirca,Huaquirca — Apurímac,Sierra,350.9573,-14.361135,-72.766688
+030305,Apurímac,Antabamba,Oropesa,Oropesa — Apurímac,Sierra,1171.7343,-14.456832,-72.504503
+030501,Apurímac,Cotabambas,Tambobamba,Tambobamba — Apurímac,Sierra,715.1305,-13.898535,-72.203563
+030502,Apurímac,Cotabambas,Cotabambas,Cotabambas — Apurímac,Sierra,327.3661,-13.760315,-72.345977
+030503,Apurímac,Cotabambas,Coyllurqui,Coyllurqui — Apurímac,Sierra,419.4683,-13.923255,-72.386881
+030504,Apurímac,Cotabambas,Haquira,Haquira — Apurímac,Sierra,484.747,-14.27472,-72.252568
+030505,Apurímac,Cotabambas,Mara,Mara — Apurímac,Sierra,222.279,-14.01719,-72.082923
+030506,Apurímac,Cotabambas,Challhuahuacho,Challhuahuacho — Apurímac,Sierra,454.085,-14.178267,-72.302618
+030701,Apurímac,Grau,Chuquibambilla,Chuquibambilla — Apurímac,Sierra,425.6764,-14.104001,-72.76415
+030702,Apurímac,Grau,Curpahuasi,Curpahuasi — Apurímac,Sierra,310.4001,-13.965932,-72.650482
+030703,Apurímac,Grau,Gamarra,Gamarra — Apurímac,Sierra,349.943,-13.847998,-72.557456
+030704,Apurímac,Grau,Huayllati,Huayllati — Apurímac,Sierra,124.2596,-13.956822,-72.500398
+030705,Apurímac,Grau,Mamara,Mamara — Apurímac,Sierra,62.7252,-14.21426,-72.566965
+030706,Apurímac,Grau,Micaela Bastidas,Micaela Bastidas — Apurímac,Sierra,104.8706,-14.13533,-72.59154
+030707,Apurímac,Grau,Pataypampa,Pataypampa — Apurímac,Sierra,146.5068,-14.221535,-72.751716
+030708,Apurímac,Grau,Progreso,Progreso — Apurímac,Sierra,240.6789,-14.104227,-72.436108
+030709,Apurímac,Grau,San Antonio,San Antonio — Apurímac,Sierra,25.3751,-14.17926,-72.600461
+030710,Apurímac,Grau,Santa Rosa,Santa Rosa — Apurímac,Sierra,31.0666,-14.121958,-72.660056
+030711,Apurímac,Grau,Turpay,Turpay — Apurímac,Sierra,51.0109,-14.220935,-72.643691
+030712,Apurímac,Grau,Vilcabamba,Vilcabamba — Apurímac,Sierra,6.5842,-14.07836,-72.635116
+030713,Apurímac,Grau,Virundo,Virundo — Apurímac,Sierra,114.3336,-14.293415,-72.665751
+030714,Apurímac,Grau,Curasco,Curasco — Apurímac,Sierra,136.5338,-14.104475,-72.543417
+040119,Arequipa,Arequipa,San Juan de Tarucani,San Juan de Tarucani — Arequipa,Sierra,2391.3566,-16.210082,-71.094223
+040128,Arequipa,Arequipa,Yura,Yura — Arequipa,Sierra,1923.1678,-16.160215,-71.614071
+040203,Arequipa,Camaná,Mariano Nicolás Valcarcel,Mariano Nicolás Valcarcel — Arequipa,Costa,555.1143,-16.055576,-73.117213
+040204,Arequipa,Camaná,Mariscal Cáceres,Mariscal Cáceres — Arequipa,Costa,593.4546,-16.475795,-72.864624
+040206,Arequipa,Camaná,Ocoña,Ocoña — Arequipa,Costa,1421.3956,-16.26594,-73.002021
+040301,Arequipa,Caravelí,Caravelí,Caravelí — Arequipa,Costa,754.0785,-15.864432,-73.327495
+040302,Arequipa,Caravelí,Acari,Acari — Arequipa,Costa,775.881,-15.408459,-74.542778
+040303,Arequipa,Caravelí,Atico,Atico — Arequipa,Costa,3093.3024,-16.070113,-73.555454
+040304,Arequipa,Caravelí,Atiquipa,Atiquipa — Arequipa,Costa,423.0637,-15.665435,-74.276028
+040305,Arequipa,Caravelí,Bella Unión,Bella Unión — Arequipa,Costa,1574.7998,-15.377221,-74.74239
+040306,Arequipa,Caravelí,Cahuacho,Cahuacho — Arequipa,Sierra,1384.6967,-15.553289,-73.428315
+040307,Arequipa,Caravelí,Chala,Chala — Arequipa,Costa,340.2101,-15.775702,-74.191189
+040308,Arequipa,Caravelí,Cháparra,Cháparra — Arequipa,Costa,1501.5148,-15.830728,-73.961483
+040309,Arequipa,Caravelí,Huanuhuanu,Huanuhuanu — Arequipa,Costa,705.1801,-15.548008,-74.150749
+040310,Arequipa,Caravelí,Jaqui,Jaqui — Arequipa,Costa,422.7595,-15.445213,-74.393379
+040311,Arequipa,Caravelí,Lomas,Lomas — Arequipa,Costa,446.2535,-15.362376,-74.950873
+040312,Arequipa,Caravelí,Quicacha,Quicacha — Arequipa,Sierra,1035.9569,-15.56088,-73.744676
+040313,Arequipa,Caravelí,Yauca,Yauca — Arequipa,Costa,542.9388,-15.636295,-74.441972
+040401,Arequipa,Castilla,Aplao,Aplao — Arequipa,Costa,619.1668,-16.017,-72.531222
+040402,Arequipa,Castilla,Andagua,Andagua — Arequipa,Sierra,472.2211,-15.49269,-72.413276
+040403,Arequipa,Castilla,Ayo,Ayo — Arequipa,Sierra,285.6535,-15.634349,-72.293233
+040404,Arequipa,Castilla,Chachas,Chachas — Arequipa,Sierra,1197.6034,-15.18992,-72.140168
+040405,Arequipa,Castilla,Chilcaymarca,Chilcaymarca — Arequipa,Sierra,182.5444,-15.345063,-72.378492
+040406,Arequipa,Castilla,Choco,Choco — Arequipa,Sierra,904.4432,-15.423511,-72.080907
+040409,Arequipa,Castilla,Orcopampa,Orcopampa — Arequipa,Sierra,729.6217,-15.136125,-72.285258
+040410,Arequipa,Castilla,Pampacolca,Pampacolca — Arequipa,Sierra,266.0523,-15.676939,-72.623487
+040413,Arequipa,Castilla,Uraca,Uraca — Arequipa,Costa,693.8418,-16.261014,-72.51165
+040501,Arequipa,Caylloma,Chivay,Chivay — Arequipa,Sierra,243.1134,-15.641679,-71.573062
+040502,Arequipa,Caylloma,Achoma,Achoma — Arequipa,Sierra,366.1901,-15.813589,-71.727466
+040503,Arequipa,Caylloma,Cabanaconde,Cabanaconde — Arequipa,Sierra,462.3052,-15.689063,-71.953072
+040504,Arequipa,Caylloma,Callalli,Callalli — Arequipa,Sierra,1543.5598,-15.490169,-71.231817
+040505,Arequipa,Caylloma,Caylloma,Caylloma — Arequipa,Sierra,1508.3326,-15.103196,-71.807127
+040506,Arequipa,Caylloma,Coporaque,Coporaque — Arequipa,Sierra,114.3024,-15.588967,-71.631342
+040509,Arequipa,Caylloma,Ichupampa,Ichupampa — Arequipa,Sierra,74.5449,-15.585752,-71.701465
+040510,Arequipa,Caylloma,Lari,Lari — Arequipa,Sierra,389.8791,-15.498919,-71.749789
+040512,Arequipa,Caylloma,Maca,Maca — Arequipa,Sierra,237.2629,-15.738346,-71.799413
+040513,Arequipa,Caylloma,Madrigal,Madrigal — Arequipa,Sierra,159.5505,-15.539542,-71.859699
+040514,Arequipa,Caylloma,San Antonio de Chuca,San Antonio de Chuca — Arequipa,Sierra,1545.7021,-15.798882,-71.096917
+040515,Arequipa,Caylloma,Sibayo,Sibayo — Arequipa,Sierra,284.3886,-15.350175,-71.577978
+040516,Arequipa,Caylloma,Tapay,Tapay — Arequipa,Sierra,414.4814,-15.424115,-71.92758
+040517,Arequipa,Caylloma,Tisco,Tisco — Arequipa,Sierra,1445.0039,-15.208089,-71.362612
+040518,Arequipa,Caylloma,Tuti,Tuti — Arequipa,Sierra,239.9897,-15.481145,-71.597394
+040519,Arequipa,Caylloma,Yanque,Yanque — Arequipa,Sierra,1114.9446,-15.802239,-71.471574
+040601,Arequipa,Condesuyos,Chuquibamba,Chuquibamba — Arequipa,Sierra,1186.5352,-16.036927,-72.799711
+040602,Arequipa,Condesuyos,Andaray,Andaray — Arequipa,Sierra,811.1622,-15.78795,-72.815586
+040603,Arequipa,Condesuyos,Cayarani,Cayarani — Arequipa,Sierra,1394.769,-15.026335,-72.36087
+040604,Arequipa,Condesuyos,Chichas,Chichas — Arequipa,Sierra,390.9296,-15.521975,-72.968468
+040605,Arequipa,Condesuyos,Iray,Iray — Arequipa,Sierra,237.8077,-15.914396,-72.593701
+040606,Arequipa,Condesuyos,Río Grande,Río Grande — Arequipa,Costa,533.0364,-15.842239,-73.177991
+040607,Arequipa,Condesuyos,Salamanca,Salamanca — Arequipa,Sierra,1241.6539,-15.412173,-72.719939
+040608,Arequipa,Condesuyos,Yanaquihua,Yanaquihua — Arequipa,Sierra,1056.16,-15.69182,-73.016859
+040804,Arequipa,La Unión,Huaynacotas,Huaynacotas — Arequipa,Sierra,935.776,-14.92425,-72.777537
+040806,Arequipa,La Unión,Puyca,Puyca — Arequipa,Sierra,1504.7986,-14.941845,-72.534804
+040809,Arequipa,La Unión,Tauria,Tauria — Arequipa,Sierra,317.8403,-15.411105,-73.177233
+040811,Arequipa,La Unión,Toro,Toro — Arequipa,Sierra,526.1375,-15.397461,-73.019132
+050502,Ayacucho,La Mar,Anco,Anco — Ayacucho,Sierra,748.4385,-13.054725,-73.672044
+050505,Ayacucho,La Mar,Chungui,Chungui — Ayacucho,Sierra,518.4567,-13.242698,-73.631022
+050511,Ayacucho,La Mar,Oronccoy,Oronccoy — Ayacucho,Sierra,553.7099,-13.328742,-73.406404
+050607,Ayacucho,Lucanas,Huac-Huas,Huac-Huas — Ayacucho,Sierra,312.3616,-14.171925,-74.991519
+050608,Ayacucho,Lucanas,Laramate,Laramate — Ayacucho,Sierra,779.3609,-14.277515,-74.826295
+050609,Ayacucho,Lucanas,Leoncio Prado,Leoncio Prado — Ayacucho,Sierra,1109.8211,-14.68898,-74.644948
+050610,Ayacucho,Lucanas,Llauta,Llauta — Ayacucho,Sierra,493.1541,-14.251106,-74.932998
+050612,Ayacucho,Lucanas,Ocaña,Ocaña — Ayacucho,Sierra,858.4088,-14.43139,-74.884833
+050613,Ayacucho,Lucanas,Otoca,Otoca — Ayacucho,Sierra,716.0263,-14.494832,-74.645957
+050614,Ayacucho,Lucanas,Saisa,Saisa — Ayacucho,Sierra,575.2594,-14.9421,-74.349677
+050615,Ayacucho,Lucanas,San Cristobal,San Cristobal — Ayacucho,Sierra,407.193,-14.80807,-74.219799
+050617,Ayacucho,Lucanas,San Pedro,San Pedro — Ayacucho,Sierra,727.0445,-14.966325,-74.204022
+050619,Ayacucho,Lucanas,Sancos,Sancos — Ayacucho,Sierra,1503.2005,-15.160964,-74.165129
+050621,Ayacucho,Lucanas,Santa Lucía,Santa Lucía — Ayacucho,Sierra,1033.2697,-14.91999,-74.558781
+050702,Ayacucho,Parinacochas,Chumpi,Chumpi — Ayacucho,Sierra,372.0952,-15.1026,-73.687649
+050705,Ayacucho,Parinacochas,Pullo,Pullo — Ayacucho,Sierra,1562.4933,-15.37937,-74.055393
+050706,Ayacucho,Parinacochas,Puyusca,Puyusca — Ayacucho,Sierra,643.1253,-15.277922,-73.56813
+050801,Ayacucho,Paucar del Sara Sara,Pausa,Pausa — Ayacucho,Sierra,251.4179,-15.30915,-73.361199
+070101,Callao,Callao,Callao,Callao — Callao,Costa,50.0645,-12.003652,-77.119009
+070102,Callao,Callao,Bellavista,Bellavista — Callao,Costa,4.5661,-12.059837,-77.111112
+070103,Callao,Callao,Carmen de la Legua Reynoso,Carmen de la Legua Reynoso — Callao,Costa,1.9137,-12.042416,-77.090934
+070104,Callao,Callao,La Perla,La Perla — Callao,Costa,3.2649,-12.071403,-77.117357
+070105,Callao,Callao,La Punta,La Punta — Callao,Costa,0.7937,-12.070898,-77.162286
+070106,Callao,Callao,Ventanilla,Ventanilla — Callao,Costa,78.0994,-11.883923,-77.123224
+070107,Callao,Callao,Mi Perú,Mi Perú — Callao,Costa,2.8135,-11.853541,-77.120379
+080101,Cusco,Cusco,Cusco,Cusco — Cusco,Sierra,85.892,-13.497509,-71.975015
+080102,Cusco,Cusco,Ccorca,Ccorca — Cusco,Sierra,161.8493,-13.588116,-72.089179
+080103,Cusco,Cusco,Poroy,Poroy — Cusco,Sierra,29.094,-13.500171,-72.028753
+080104,Cusco,Cusco,San Jeronimo,San Jeronimo — Cusco,Sierra,95.8199,-13.558345,-71.888324
+080105,Cusco,Cusco,San Sebastian,San Sebastian — Cusco,Sierra,68.2867,-13.534751,-71.913185
+080106,Cusco,Cusco,Santiago,Santiago — Cusco,Sierra,59.1396,-13.570293,-71.992018
+080107,Cusco,Cusco,Saylla,Saylla — Cusco,Sierra,24.1909,-13.54777,-71.833418
+080108,Cusco,Cusco,Wanchaq,Wanchaq — Cusco,Sierra,5.9118,-13.530173,-71.954663
+080201,Cusco,Acomayo,Acomayo,Acomayo — Cusco,Sierra,141.6393,-13.901614,-71.668435
+080202,Cusco,Acomayo,Acopia,Acopia — Cusco,Sierra,79.2561,-14.042631,-71.506891
+080203,Cusco,Acomayo,Acos,Acos — Cusco,Sierra,137.9937,-13.940405,-71.739932
+080204,Cusco,Acomayo,Mosoc Llacta,Mosoc Llacta — Cusco,Sierra,36.3243,-14.10695,-71.493852
+080205,Cusco,Acomayo,Pomacanchi,Pomacanchi — Cusco,Sierra,267.9429,-14.051982,-71.62572
+080206,Cusco,Acomayo,Rondocan,Rondocan — Cusco,Sierra,183.4117,-13.78363,-71.765129
+080207,Cusco,Acomayo,Sangarara,Sangarara — Cusco,Sierra,86.2465,-13.953043,-71.565275
+080301,Cusco,Anta,Anta,Anta — Cusco,Sierra,187.7669,-13.48474,-72.166603
+080302,Cusco,Anta,Ancahuasi,Ancahuasi — Cusco,Sierra,124.2395,-13.45474,-72.320416
+080303,Cusco,Anta,Cachimayo,Cachimayo — Cusco,Sierra,43.6971,-13.465905,-72.04464
+080304,Cusco,Anta,Chinchaypujio,Chinchaypujio — Cusco,Sierra,396.4092,-13.611737,-72.265526
+080305,Cusco,Anta,Huarocondo,Huarocondo — Cusco,Sierra,220.6025,-13.376548,-72.277503
+080306,Cusco,Anta,Limatambo,Limatambo — Cusco,Sierra,506.514,-13.483139,-72.437171
+080307,Cusco,Anta,Mollepata,Mollepata — Cusco,Sierra,369.5199,-13.44786,-72.651321
+080308,Cusco,Anta,Pucyura,Pucyura — Cusco,Sierra,34.0235,-13.482304,-72.102354
+080309,Cusco,Anta,Zurite,Zurite — Cusco,Sierra,60.9827,-13.468737,-72.235228
+080401,Cusco,Calca,Calca,Calca — Cusco,Sierra,313.027,-13.289217,-71.973576
+080402,Cusco,Calca,Coya,Coya — Cusco,Sierra,70.3776,-13.39827,-71.919056
+080403,Cusco,Calca,Lamay,Lamay — Cusco,Sierra,95.6835,-13.325775,-71.882135
+080404,Cusco,Calca,Lares,Lares — Cusco,Sierra,733.1589,-13.067457,-72.034858
+080405,Cusco,Calca,Pisac,Pisac — Cusco,Sierra,148.0256,-13.388395,-71.800397
+080406,Cusco,Calca,San Salvador,San Salvador — Cusco,Sierra,128.3303,-13.499094,-71.775759
+080407,Cusco,Calca,Taray,Taray — Cusco,Sierra,54.9708,-13.457881,-71.887477
+080408,Cusco,Calca,Yanatile,Yanatile — Cusco,Selva,1995.9043,-12.765663,-72.135572
+080501,Cusco,Canas,Yanaoca,Yanaoca — Cusco,Sierra,291.9416,-14.268647,-71.460045
+080502,Cusco,Canas,Checca,Checca — Cusco,Sierra,505.4662,-14.501636,-71.507695
+080503,Cusco,Canas,Kunturkanki,Kunturkanki — Cusco,Sierra,395.005,-14.526743,-71.294334
+080504,Cusco,Canas,Langui,Langui — Cusco,Sierra,171.6615,-14.400459,-71.284609
+080505,Cusco,Canas,Layo,Layo — Cusco,Sierra,427.3555,-14.532758,-71.094907
+080506,Cusco,Canas,Pampamarca,Pampamarca — Cusco,Sierra,31.262,-14.144733,-71.452736
+080507,Cusco,Canas,Quehue,Quehue — Cusco,Sierra,149.2696,-14.359794,-71.439153
+080508,Cusco,Canas,Tupac Amaru,Tupac Amaru — Cusco,Sierra,115.4822,-14.150115,-71.527287
+080601,Cusco,Canchis,Sicuani,Sicuani — Cusco,Sierra,648.7245,-14.253627,-71.093916
+080602,Cusco,Canchis,Checacupe,Checacupe — Cusco,Sierra,940.3791,-13.979318,-70.928915
+080603,Cusco,Canchis,Combapata,Combapata — Cusco,Sierra,173.953,-14.087802,-71.354557
+080604,Cusco,Canchis,Marangani,Marangani — Cusco,Sierra,440.3226,-14.375698,-71.113977
+080605,Cusco,Canchis,Pitumarca,Pitumarca — Cusco,Sierra,1094.8605,-13.881267,-71.148741
+080606,Cusco,Canchis,San Pablo,San Pablo — Cusco,Sierra,524.8559,-14.172712,-71.068195
+080607,Cusco,Canchis,San Pedro,San Pedro — Cusco,Sierra,56.1521,-14.170743,-71.341295
+080608,Cusco,Canchis,Tinta,Tinta — Cusco,Sierra,82.8393,-14.168274,-71.402768
+080701,Cusco,Chumbivilcas,Santo Tomás,Santo Tomás — Cusco,Sierra,1907.5292,-14.62291,-72.193968
+080702,Cusco,Chumbivilcas,Capacmarca,Capacmarca — Cusco,Sierra,268.2882,-14.044865,-71.98982
+080703,Cusco,Chumbivilcas,Chamaca,Chamaca — Cusco,Sierra,652.5223,-14.340557,-71.868217
+080704,Cusco,Chumbivilcas,Colquemarca,Colquemarca — Cusco,Sierra,452.9939,-14.244187,-72.025893
+080705,Cusco,Chumbivilcas,Livitaca,Livitaca — Cusco,Sierra,960.7751,-14.413147,-71.662271
+080706,Cusco,Chumbivilcas,Llusco,Llusco — Cusco,Sierra,315.4331,-14.431819,-72.156118
+080707,Cusco,Chumbivilcas,Quiñota,Quiñota — Cusco,Sierra,226.3695,-14.370185,-72.20495
+080708,Cusco,Chumbivilcas,Velille,Velille — Cusco,Sierra,572.0203,-14.544633,-71.885398
+080801,Cusco,Espinar,Espinar,Espinar — Cusco,Sierra,740.5374,-14.914055,-71.342844
+080802,Cusco,Espinar,Condoroma,Condoroma — Cusco,Sierra,517.0747,-15.291503,-71.057824
+080803,Cusco,Espinar,Coporaque,Coporaque — Cusco,Sierra,1546.826,-14.767024,-71.691257
+080804,Cusco,Espinar,Ocoruro,Ocoruro — Cusco,Sierra,360.4849,-15.074814,-71.142085
+080805,Cusco,Espinar,Pallpata,Pallpata — Cusco,Sierra,820.133,-14.944332,-71.079668
+080806,Cusco,Espinar,Pichigua,Pichigua — Cusco,Sierra,274.7623,-14.689225,-71.328373
+080807,Cusco,Espinar,Suyckutambo,Suyckutambo — Cusco,Sierra,629.2923,-15.000584,-71.644211
+080808,Cusco,Espinar,Alto Pichigua,Alto Pichigua — Cusco,Sierra,360.7125,-14.737554,-71.216721
+080901,Cusco,La Convencion,Santa Ana,Santa Ana — Cusco,Selva,391.7952,-12.860782,-72.74408
+080902,Cusco,La Convencion,Echarate,Echarate — Cusco,Selva,7640.1864,-12.258769,-72.70768
+080903,Cusco,La Convencion,Huayopata,Huayopata — Cusco,Selva,530.5958,-13.052989,-72.491966
+080904,Cusco,La Convencion,Maranura,Maranura — Cusco,Selva,164.7468,-12.934487,-72.614448
+080905,Cusco,La Convencion,Ocobamba,Ocobamba — Cusco,Selva,863.5226,-12.89114,-72.432022
+080906,Cusco,La Convencion,Quellouno,Quellouno — Cusco,Selva,1966.82,-12.507421,-72.38981
+080908,Cusco,La Convencion,Santa Teresa,Santa Teresa — Cusco,Selva,1330.3064,-13.231341,-72.680851
+080909,Cusco,La Convencion,Vilcabamba,Vilcabamba — Cusco,Sierra,2366.6331,-13.04284,-73.020556
+080911,Cusco,La Convencion,Inkawasi,Inkawasi — Cusco,Sierra,771.5077,-13.287108,-73.208229
+080912,Cusco,La Convencion,Villa Virgen,Villa Virgen — Cusco,Sierra,439.0216,-13.048564,-73.356563
+080913,Cusco,La Convencion,Villa Kintiarina,Villa Kintiarina — Cusco,Selva,198.7833,-12.910516,-73.477988
+080915,Cusco,La Convencion,Kumpirushiato,Kumpirushiato — Cusco,Selva,2939.9702,-12.614238,-73.346249
+081001,Cusco,Paruro,Paruro,Paruro — Cusco,Sierra,152.9924,-13.730779,-71.863636
+081002,Cusco,Paruro,Accha,Accha — Cusco,Sierra,239.2051,-13.985935,-71.864152
+081003,Cusco,Paruro,Ccapi,Ccapi — Cusco,Sierra,326.0978,-13.874385,-72.009379
+081004,Cusco,Paruro,Colcha,Colcha — Cusco,Sierra,140.1035,-13.875925,-71.866126
+081005,Cusco,Paruro,Huanoquite,Huanoquite — Cusco,Sierra,361.6383,-13.695895,-72.100656
+081006,Cusco,Paruro,Omacha,Omacha — Cusco,Sierra,428.211,-14.150655,-71.796355
+081007,Cusco,Paruro,Paccaritambo,Paccaritambo — Cusco,Sierra,142.3308,-13.762891,-71.945275
+081008,Cusco,Paruro,Pillpinto,Pillpinto — Cusco,Sierra,78.593,-13.969564,-71.765894
+081009,Cusco,Paruro,Yaurisque,Yaurisque — Cusco,Sierra,101.0357,-13.649611,-71.904726
+081101,Cusco,Paucartambo,Paucartambo,Paucartambo — Cusco,Sierra,1094.237,-13.308313,-71.490077
+081102,Cusco,Paucartambo,Caicay,Caicay — Cusco,Sierra,107.0795,-13.548711,-71.679136
+081103,Cusco,Paucartambo,Challabamba,Challabamba — Cusco,Sierra,715.7015,-13.12088,-71.773619
+081104,Cusco,Paucartambo,Colquepata,Colquepata — Cusco,Sierra,460.5885,-13.42467,-71.637189
+081105,Cusco,Paucartambo,Huancarani,Huancarani — Cusco,Sierra,145.907,-13.513266,-71.629885
+081106,Cusco,Paucartambo,Kosñipata,Kosñipata — Cusco,Selva,3275.9452,-13.113412,-71.290862
+081201,Cusco,Quispicanchi,Urcos,Urcos — Cusco,Sierra,140.9528,-13.678313,-71.58819
+081202,Cusco,Quispicanchi,Andahuaylillas,Andahuaylillas — Cusco,Sierra,85.8709,-13.658619,-71.681709
+081203,Cusco,Quispicanchi,Camanti,Camanti — Cusco,Selva,3376.423,-13.364821,-70.798857
+081204,Cusco,Quispicanchi,Ccarhuayo,Ccarhuayo — Cusco,Sierra,304.2615,-13.551135,-71.356845
+081205,Cusco,Quispicanchi,Ccatca,Ccatca — Cusco,Sierra,297.5732,-13.588052,-71.462538
+081206,Cusco,Quispicanchi,Cusipata,Cusipata — Cusco,Sierra,243.2148,-13.888589,-71.431859
+081207,Cusco,Quispicanchi,Huaro,Huaro — Cusco,Sierra,108.7061,-13.751853,-71.679297
+081208,Cusco,Quispicanchi,Lucre,Lucre — Cusco,Sierra,118.2958,-13.631662,-71.774769
+081209,Cusco,Quispicanchi,Marcapata,Marcapata — Cusco,Sierra,1305.4729,-13.633082,-70.919479
+081210,Cusco,Quispicanchi,Ocongate,Ocongate — Cusco,Sierra,950.8844,-13.68369,-71.269595
+081211,Cusco,Quispicanchi,Oropesa,Oropesa — Cusco,Sierra,78.478,-13.568775,-71.783327
+081212,Cusco,Quispicanchi,Quiquijana,Quiquijana — Cusco,Sierra,365.1605,-13.802784,-71.515591
+081301,Cusco,Urubamba,Urubamba,Urubamba — Cusco,Sierra,161.2086,-13.244171,-72.133867
+081302,Cusco,Urubamba,Chinchero,Chinchero — Cusco,Sierra,102.5782,-13.409821,-72.043905
+081303,Cusco,Urubamba,Huayllabamba,Huayllabamba — Cusco,Sierra,76.9158,-13.32485,-72.038625
+081304,Cusco,Urubamba,Machupicchu,Machupicchu — Cusco,Sierra,361.5124,-13.20889,-72.475126
+081305,Cusco,Urubamba,Maras,Maras — Cusco,Sierra,141.3555,-13.334452,-72.155829
+081306,Cusco,Urubamba,Ollantaytambo,Ollantaytambo — Cusco,Sierra,579.9309,-13.234863,-72.311748
+081307,Cusco,Urubamba,Yucay,Yucay — Cusco,Sierra,23.8144,-13.291888,-72.077562
+090404,Huancavelica,Castrovirreyna,Capillas,Capillas — Huancavelica,Sierra,399.9554,-13.335277,-75.592969
+090410,Huancavelica,Castrovirreyna,San Juan,San Juan — Huancavelica,Sierra,195.5385,-13.265616,-75.666051
+090612,Huancavelica,Huaytara,San Isidro,San Isidro — Huancavelica,Sierra,168.6197,-13.979432,-75.239596
+090613,Huancavelica,Huaytara,Santiago de Chocorvos,Santiago de Chocorvos — Huancavelica,Sierra,1019.588,-13.813715,-75.123976
+110101,Ica,Ica,Ica,Ica — Ica,Costa,886.5,-14.263105,-75.950792
+110102,Ica,Ica,La Tinguiña,La Tinguiña — Ica,Costa,81.619,-14.010802,-75.686285
+110103,Ica,Ica,Los Aquijes,Los Aquijes — Ica,Costa,90.6697,-14.075786,-75.649368
+110104,Ica,Ica,Ocucaje,Ocucaje — Ica,Costa,1399.7877,-14.494544,-75.775734
+110105,Ica,Ica,Pachacutec,Pachacutec — Ica,Costa,41.4288,-14.154238,-75.654822
+110106,Ica,Ica,Parcona,Parcona — Ica,Costa,17.2311,-14.05653,-75.702033
+110107,Ica,Ica,Pueblo Nuevo,Pueblo Nuevo — Ica,Costa,30.6764,-14.126991,-75.676408
+110108,Ica,Ica,Salas,Salas — Ica,Costa,657.4483,-13.920592,-75.885223
+110109,Ica,Ica,San José de los Molinos,San José de los Molinos — Ica,Costa,360.2896,-13.869128,-75.619296
+110110,Ica,Ica,San Juan Bautista,San Juan Bautista — Ica,Costa,32.5059,-13.98808,-75.736451
+110111,Ica,Ica,Santiago,Santiago — Ica,Costa,2767.9227,-14.530233,-75.449611
+110112,Ica,Ica,Subtanjalla,Subtanjalla — Ica,Costa,186.0217,-14.060955,-75.900834
+110113,Ica,Ica,Tate,Tate — Ica,Costa,6.3253,-14.151807,-75.704464
+110114,Ica,Ica,Yauca del Rosario,Yauca del Rosario — Ica,Costa,1261.4741,-14.09147,-75.420636
+110201,Ica,Chincha,Chincha Alta,Chincha Alta — Ica,Costa,225.178,-13.327521,-76.011995
+110202,Ica,Chincha,Alto Laran,Alto Laran — Ica,Costa,364.6064,-13.368272,-75.904089
+110203,Ica,Chincha,Chavin,Chavin — Ica,Sierra,426.3072,-13.134355,-75.976445
+110204,Ica,Chincha,Chincha Baja,Chincha Baja — Ica,Costa,72.9397,-13.495345,-76.152319
+110205,Ica,Chincha,El Carmen,El Carmen — Ica,Costa,754.9442,-13.514431,-75.944695
+110206,Ica,Chincha,Grocio Prado,Grocio Prado — Ica,Costa,177.9717,-13.291032,-76.154066
+110207,Ica,Chincha,Pueblo Nuevo,Pueblo Nuevo — Ica,Costa,210.5535,-13.275321,-76.088189
+110208,Ica,Chincha,San Juan de Yanac,San Juan de Yanac — Ica,Sierra,441.3286,-13.208608,-75.798517
+110210,Ica,Chincha,Sunampe,Sunampe — Ica,Costa,16.163,-13.430302,-76.1601
+110301,Ica,Nasca,Nasca,Nasca — Ica,Costa,1143.3877,-14.853548,-75.10485
+110302,Ica,Nasca,Changuillo,Changuillo — Ica,Costa,954.7194,-14.792846,-75.318967
+110303,Ica,Nasca,El Ingenio,El Ingenio — Ica,Costa,611.3233,-14.674274,-74.994914
+110304,Ica,Nasca,Marcona,Marcona — Ica,Costa,1943.7963,-15.215533,-75.083034
+110305,Ica,Nasca,Vista Alegre,Vista Alegre — Ica,Costa,534.1,-14.919984,-74.830803
+110401,Ica,Palpa,Palpa,Palpa — Ica,Costa,131.3241,-14.488292,-75.134383
+110402,Ica,Palpa,Llipata,Llipata — Ica,Costa,182.4974,-14.602867,-75.155643
+110403,Ica,Palpa,Río Grande,Río Grande — Ica,Costa,313.6549,-14.375514,-75.149085
+110404,Ica,Palpa,Santa Cruz,Santa Cruz — Ica,Costa,253.7047,-14.45303,-75.239388
+110405,Ica,Palpa,Tibillo,Tibillo — Ica,Sierra,335.8406,-14.163285,-75.15488
+110501,Ica,Pisco,Pisco,Pisco — Ica,Costa,24.6788,-13.703332,-76.186482
+110502,Ica,Pisco,Huancano,Huancano — Ica,Costa,898.3028,-13.550656,-75.629096
+110503,Ica,Pisco,Humay,Humay — Ica,Costa,909.6347,-13.733935,-75.754862
+110504,Ica,Pisco,Independencia,Independencia — Ica,Costa,268.5918,-13.648291,-76.012176
+110505,Ica,Pisco,Paracas,Paracas — Ica,Costa,1425.1806,-14.090459,-76.145322
+110506,Ica,Pisco,San Andrés,San Andrés — Ica,Costa,232.4024,-13.806876,-76.083145
+110507,Ica,Pisco,San Clemente,San Clemente — Ica,Costa,136.8458,-13.636541,-76.150308
+110508,Ica,Pisco,Tupac Amaru Inca,Tupac Amaru Inca — Ica,Costa,55.6432,-13.729645,-76.118876
+130811,La Libertad,Pataz,Santiago de Challas,Santiago de Challas — La Libertad,Sierra,130.5548,-8.43331,-77.364751
+130901,La Libertad,Sanchez Carrion,Huamachuco,Huamachuco — La Libertad,Sierra,416.0764,-7.825752,-78.048089
+130907,La Libertad,Sanchez Carrion,Sarin,Sarin — La Libertad,Sierra,335.8885,-7.918858,-77.926323
+131001,La Libertad,Santiago de Chuco,Santiago de Chuco,Santiago de Chuco — La Libertad,Sierra,1081.8505,-8.379925,-78.282307
+131002,La Libertad,Santiago de Chuco,Angasmarca,Angasmarca — La Libertad,Sierra,146.051,-8.1452,-78.054401
+131003,La Libertad,Santiago de Chuco,Cachicadan,Cachicadan — La Libertad,Sierra,270.474,-8.011951,-78.053239
+131004,La Libertad,Santiago de Chuco,Mollebamba,Mollebamba — La Libertad,Sierra,69.4287,-8.117875,-77.981141
+131005,La Libertad,Santiago de Chuco,Mollepata,Mollepata — La Libertad,Sierra,69.1235,-8.141829,-77.937868
+131007,La Libertad,Santiago de Chuco,Santa Cruz de Chuca,Santa Cruz de Chuca — La Libertad,Sierra,167.9689,-8.186043,-78.107109
+131008,La Libertad,Santiago de Chuco,Sitabamba,Sitabamba — La Libertad,Sierra,315.1682,-8.02024,-77.805052
+131202,La Libertad,Viru,Chao,Chao — La Libertad,Costa,1677.0083,-8.548077,-78.515131
+131203,La Libertad,Viru,Guadalupito,Guadalupito — La Libertad,Costa,428.0582,-8.820495,-78.650714
+150101,Lima,Lima,Lima,Lima — Lima,Costa,21.5618,-12.055186,-77.026502
+150102,Lima,Lima,Ancon,Ancon — Lima,Costa,311.0024,-11.696872,-77.09128
+150103,Lima,Lima,Ate,Ate — Lima,Costa,84.6158,-12.038741,-76.896923
+150104,Lima,Lima,Barranco,Barranco — Lima,Costa,2.7526,-12.143931,-77.020254
+150105,Lima,Lima,Breña,Breña — Lima,Costa,3.2074,-12.059354,-77.050121
+150106,Lima,Lima,Carabayllo,Carabayllo — Lima,Costa,312.236,-11.819267,-76.997823
+150107,Lima,Lima,Chaclacayo,Chaclacayo — Lima,Costa,42.8073,-11.992524,-76.776456
+150108,Lima,Lima,Chorrillos,Chorrillos — Lima,Costa,36.8824,-12.192303,-77.009017
+150109,Lima,Lima,Cieneguilla,Cieneguilla — Lima,Costa,225.2908,-12.072515,-76.777307
+150110,Lima,Lima,Comas,Comas — Lima,Costa,48.9283,-11.932321,-77.040606
+150111,Lima,Lima,El Agustino,El Agustino — Lima,Costa,13.323,-12.041879,-76.995792
+150112,Lima,Lima,Independencia,Independencia — Lima,Costa,16.1248,-11.989002,-77.047387
+150113,Lima,Lima,Jesús María,Jesús María — Lima,Costa,4.3369,-12.078799,-77.046632
+150114,Lima,Lima,La Molina,La Molina — Lima,Costa,48.6364,-12.090113,-76.922696
+150115,Lima,Lima,La Victoria,La Victoria — Lima,Costa,9.119,-12.074323,-77.018416
+150116,Lima,Lima,Lince,Lince — Lima,Costa,2.747,-12.085313,-77.037029
+150117,Lima,Lima,Los Olivos,Los Olivos — Lima,Costa,18.2094,-11.965108,-77.073175
+150118,Lima,Lima,Lurigancho,Lurigancho — Lima,Costa,245.5723,-11.948832,-76.762701
+150119,Lima,Lima,Lurin,Lurin — Lima,Costa,188.3883,-12.238083,-76.783889
+150120,Lima,Lima,Magdalena del Mar,Magdalena del Mar — Lima,Costa,3.6455,-12.096095,-77.068352
+150121,Lima,Lima,Pueblo Libre,Pueblo Libre — Lima,Costa,4.6378,-12.076768,-77.067976
+150122,Lima,Lima,Miraflores,Miraflores — Lima,Costa,9.1818,-12.121498,-77.025887
+150123,Lima,Lima,Pachacamac,Pachacamac — Lima,Costa,185.586,-12.149535,-76.791283
+150124,Lima,Lima,Pucusana,Pucusana — Lima,Costa,29.42,-12.468434,-76.772497
+150125,Lima,Lima,Puente Piedra,Puente Piedra — Lima,Costa,50.5826,-11.876448,-77.074722
+150126,Lima,Lima,Punta Hermosa,Punta Hermosa — Lima,Costa,121.8774,-12.26176,-76.728918
+150127,Lima,Lima,Punta Negra,Punta Negra — Lima,Costa,129.616,-12.298251,-76.699199
+150128,Lima,Lima,Rimac,Rimac — Lima,Costa,12.1244,-12.020492,-77.035293
+150129,Lima,Lima,San Bartolo,San Bartolo — Lima,Costa,53.6562,-12.367693,-76.718803
+150130,Lima,Lima,San Borja,San Borja — Lima,Costa,10.3306,-12.096228,-76.995671
+150131,Lima,Lima,San Isidro,San Isidro — Lima,Costa,9.7673,-12.098233,-77.035523
+150132,Lima,Lima,San Juan de Lurigancho,San Juan de Lurigancho — Lima,Costa,140.3954,-11.948751,-76.978092
+150133,Lima,Lima,San Juan de Miraflores,San Juan de Miraflores — Lima,Costa,22.3553,-12.155512,-76.972323
+150134,Lima,Lima,San Luis,San Luis — Lima,Costa,3.4736,-12.072337,-76.995952
+150135,Lima,Lima,San Martín de Porres,San Martín de Porres — Lima,Costa,36.4553,-11.987875,-77.098288
+150136,Lima,Lima,San Miguel,San Miguel — Lima,Costa,10.0325,-12.078767,-77.095175
+150137,Lima,Lima,Santa Anita,Santa Anita — Lima,Costa,10.7191,-12.043081,-76.961995
+150138,Lima,Lima,Santa María del Mar,Santa María del Mar — Lima,Costa,7.814,-12.407972,-76.766285
+150139,Lima,Lima,Santa Rosa,Santa Rosa — Lima,Costa,17.566,-11.804952,-77.160004
+150140,Lima,Lima,Santiago de Surco,Santiago de Surco — Lima,Costa,34.6387,-12.124973,-76.982275
+150141,Lima,Lima,Surquillo,Surquillo — Lima,Costa,4.6056,-12.114159,-77.010431
+150142,Lima,Lima,Villa El Salvador,Villa El Salvador — Lima,Costa,33.8736,-12.217501,-76.949238
+150143,Lima,Lima,Villa María del Triunfo,Villa María del Triunfo — Lima,Costa,66.2396,-12.176617,-76.919021
+150201,Lima,Barranca,Barranca,Barranca — Lima,Costa,160.9349,-10.722266,-77.706598
+150202,Lima,Barranca,Paramonga,Paramonga — Lima,Costa,414.0307,-10.506778,-77.751394
+150203,Lima,Barranca,Pativilca,Pativilca — Lima,Costa,282.2206,-10.618783,-77.651498
+150204,Lima,Barranca,Supe,Supe — Lima,Costa,519.7188,-10.814321,-77.602038
+150205,Lima,Barranca,Supe Puerto,Supe Puerto — Lima,Costa,15.4655,-10.7877,-77.730535
+150302,Lima,Cajatambo,Copa,Copa — Lima,Sierra,205.4806,-10.378535,-77.058582
+150303,Lima,Cajatambo,Gorgor,Gorgor — Lima,Sierra,336.2476,-10.620123,-76.988617
+150304,Lima,Cajatambo,Huancapon,Huancapon — Lima,Sierra,150.1819,-10.524233,-77.112924
+150305,Lima,Cajatambo,Manas,Manas — Lima,Sierra,282.8791,-10.614321,-77.223296
+150401,Lima,Canta,Canta,Canta — Lima,Sierra,134.1635,-11.472512,-76.568519
+150402,Lima,Canta,Arahuay,Arahuay — Lima,Sierra,135.2716,-11.649983,-76.682852
+150403,Lima,Canta,Huamantanga,Huamantanga — Lima,Sierra,493.4083,-11.553465,-76.816888
+150404,Lima,Canta,Huaros,Huaros — Lima,Sierra,327.3454,-11.409851,-76.476132
+150405,Lima,Canta,Lachaqui,Lachaqui — Lima,Sierra,128.3793,-11.558651,-76.597594
+150406,Lima,Canta,San Buenaventura,San Buenaventura — Lima,Sierra,107.5666,-11.442934,-76.647264
+150407,Lima,Canta,Santa Rosa de Quives,Santa Rosa de Quives — Lima,Costa,409.499,-11.648935,-76.816873
+150501,Lima,Cañete,San Vicente de Cañete,San Vicente de Cañete — Lima,Costa,519.7274,-13.190118,-76.25474
+150502,Lima,Cañete,Asia,Asia — Lima,Costa,281.9551,-12.80379,-76.489793
+150503,Lima,Cañete,Calango,Calango — Lima,Costa,526.8948,-12.465926,-76.438027
+150504,Lima,Cañete,Cerro Azul,Cerro Azul — Lima,Costa,120.9217,-12.967644,-76.46905
+150505,Lima,Cañete,Chilca,Chilca — Lima,Costa,483.2527,-12.419299,-76.603631
+150506,Lima,Cañete,Coayllo,Coayllo — Lima,Costa,600.3122,-12.652303,-76.424357
+150507,Lima,Cañete,Imperial,Imperial — Lima,Costa,52.2542,-13.041923,-76.365076
+150508,Lima,Cañete,Lunahuana,Lunahuana — Lima,Costa,493.4396,-13.012486,-76.099374
+150509,Lima,Cañete,Mala,Mala — Lima,Costa,131.1435,-12.654961,-76.60709
+150510,Lima,Cañete,Nuevo Imperial,Nuevo Imperial — Lima,Costa,320.2124,-12.945322,-76.252729
+150511,Lima,Cañete,Pacaran,Pacaran — Lima,Costa,238.4084,-12.89541,-76.089159
+150512,Lima,Cañete,Quilmana,Quilmana — Lima,Costa,449.0001,-12.868499,-76.34457
+150513,Lima,Cañete,San Antonio,San Antonio — Lima,Costa,39.3039,-12.616111,-76.668063
+150514,Lima,Cañete,San Luis,San Luis — Lima,Costa,37.4669,-13.049068,-76.422415
+150515,Lima,Cañete,Santa Cruz de Flores,Santa Cruz de Flores — Lima,Costa,94.3306,-12.561698,-76.660615
+150516,Lima,Cañete,Zuñiga,Zuñiga — Lima,Costa,129.2873,-12.839381,-76.020125
+150601,Lima,Huaral,Huaral,Huaral — Lima,Costa,645.6004,-11.404698,-77.190159
+150602,Lima,Huaral,Atavillos Alto,Atavillos Alto — Lima,Sierra,345.1368,-11.278147,-76.616084
+150603,Lima,Huaral,Atavillos Bajo,Atavillos Bajo — Lima,Sierra,176.593,-11.347645,-76.755496
+150604,Lima,Huaral,Aucallama,Aucallama — Lima,Costa,719.7866,-11.525825,-77.027892
+150605,Lima,Huaral,Chancay,Chancay — Lima,Costa,155.1311,-11.499809,-77.299945
+150606,Lima,Huaral,Ihuari,Ihuari — Lima,Sierra,474.2879,-11.21302,-76.975914
+150607,Lima,Huaral,Lampian,Lampian — Lima,Sierra,147.9789,-11.242421,-76.854346
+150608,Lima,Huaral,Pacaraos,Pacaraos — Lima,Sierra,305.6925,-11.139855,-76.676409
+150609,Lima,Huaral,San Miguel de Acos,San Miguel de Acos — Lima,Sierra,41.5906,-11.2941,-76.764963
+150611,Lima,Huaral,Sumbilca,Sumbilca — Lima,Sierra,236.9053,-11.393825,-76.849882
+150612,Lima,Huaral,Veintisiete de Noviembre,Veintisiete de Noviembre — Lima,Sierra,206.8483,-11.154774,-76.774005
+150701,Lima,Huarochirí,Matucana,Matucana — Lima,Sierra,180.5568,-11.809632,-76.391851
+150702,Lima,Huarochirí,Antioquía,Antioquía — Lima,Costa,417.6077,-12.057563,-76.561122
+150703,Lima,Huarochirí,Callahuanca,Callahuanca — Lima,Costa,50.6339,-11.814212,-76.581182
+150704,Lima,Huarochirí,Carampoma,Carampoma — Lima,Sierra,231.8338,-11.62765,-76.374398
+150706,Lima,Huarochirí,Cuenca,Cuenca — Lima,Sierra,67.543,-12.145613,-76.448171
+150707,Lima,Huarochirí,Huachupampa,Huachupampa — Lima,Sierra,78.8043,-11.688262,-76.610784
+150708,Lima,Huarochirí,Huanza,Huanza — Lima,Sierra,234.0939,-11.562863,-76.433355
+150709,Lima,Huarochirí,Huarochirí,Huarochirí — Lima,Sierra,240.418,-12.04714,-76.291913
+150710,Lima,Huarochirí,Lahuaytambo,Lahuaytambo — Lima,Sierra,81.995,-12.097422,-76.399537
+150711,Lima,Huarochirí,Langa,Langa — Lima,Sierra,76.7166,-12.15634,-76.37285
+150712,Lima,Huarochirí,San Pedro de Laraos,San Pedro de Laraos — Lima,Sierra,117.3577,-11.579893,-76.534493
+150713,Lima,Huarochirí,Mariatana,Mariatana — Lima,Sierra,168.5038,-12.266446,-76.368195
+150714,Lima,Huarochirí,Ricardo Palma,Ricardo Palma — Lima,Costa,35.0341,-11.93909,-76.622248
+150715,Lima,Huarochirí,San Andrés de Tupicocha,San Andrés de Tupicocha — Lima,Sierra,96.5187,-11.986537,-76.456463
+150716,Lima,Huarochirí,San Antonio,San Antonio — Lima,Sierra,570.3361,-11.806448,-76.787408
+150717,Lima,Huarochirí,San Bartolome,San Bartolome — Lima,Costa,42.8185,-11.91553,-76.499422
+150718,Lima,Huarochirí,San Damian,San Damian — Lima,Sierra,333.4815,-11.960489,-76.328865
+150719,Lima,Huarochirí,San Juan de Iris,San Juan de Iris — Lima,Sierra,128.3745,-11.725279,-76.46819
+150721,Lima,Huarochirí,San Lorenzo de Quinti,San Lorenzo de Quinti — Lima,Sierra,449.9417,-12.10732,-76.118955
+150723,Lima,Huarochirí,San Mateo de Otao,San Mateo de Otao — Lima,Sierra,134.5149,-11.836426,-76.52224
+150724,Lima,Huarochirí,San Pedro de Casta,San Pedro de Casta — Lima,Sierra,82.2842,-11.774059,-76.555299
+150726,Lima,Huarochirí,Sangallaya,Sangallaya — Lima,Sierra,92.5884,-12.218735,-76.26851
+150727,Lima,Huarochirí,Santa Cruz de Cocachacra,Santa Cruz de Cocachacra — Lima,Costa,33.1494,-11.927132,-76.560335
+150728,Lima,Huarochirí,Santa Eulalia,Santa Eulalia — Lima,Costa,116.8195,-11.84407,-76.654789
+150730,Lima,Huarochirí,Santiago de Tuna,Santiago de Tuna — Lima,Sierra,62.8513,-11.978943,-76.531132
+150731,Lima,Huarochirí,Santo Domingo de los Olleros,Santo Domingo de los Olleros — Lima,Sierra,577.7723,-12.268536,-76.533415
+150732,Lima,Huarochirí,Surco,Surco — Lima,Sierra,106.8265,-11.867817,-76.457659
+150801,Lima,Huaura,Huacho,Huacho — Lima,Costa,711.8719,-11.273283,-77.520975
+150802,Lima,Huaura,Ambar,Ambar — Lima,Sierra,942.13,-10.787256,-77.304712
+150803,Lima,Huaura,Caleta de Carquin,Caleta de Carquin — Lima,Costa,3.2968,-11.088114,-77.619493
+150804,Lima,Huaura,Checras,Checras — Lima,Sierra,166.9496,-10.932856,-76.832538
+150805,Lima,Huaura,Hualmay,Hualmay — Lima,Costa,6.0653,-11.091486,-77.604305
+150806,Lima,Huaura,Huaura,Huaura — Lima,Costa,481.6731,-10.994005,-77.437427
+150807,Lima,Huaura,Leoncio Prado,Leoncio Prado — Lima,Sierra,294.8098,-11.057773,-76.918384
+150808,Lima,Huaura,Paccho,Paccho — Lima,Sierra,237.5811,-10.960469,-76.955876
+150809,Lima,Huaura,Santa Leonor,Santa Leonor — Lima,Sierra,374.6112,-10.955512,-76.673253
+150810,Lima,Huaura,Santa María,Santa María — Lima,Costa,135.6115,-11.117769,-77.419477
+150811,Lima,Huaura,Sayan,Sayan — Lima,Costa,1314.413,-11.133203,-77.218792
+150812,Lima,Huaura,Vegueta,Vegueta — Lima,Costa,257.9707,-10.960456,-77.594187
+150902,Lima,Oyon,Andajes,Andajes — Lima,Sierra,153.0162,-10.764377,-76.9317
+150903,Lima,Oyon,Caujul,Caujul — Lima,Sierra,104.4535,-10.778105,-77.000105
+150904,Lima,Oyon,Cochamarca,Cochamarca — Lima,Sierra,258.6001,-10.881815,-77.139804
+150905,Lima,Oyon,Navan,Navan — Lima,Sierra,230.7365,-10.86218,-77.039797
+150906,Lima,Oyon,Pachangara,Pachangara — Lima,Sierra,255.1676,-10.836418,-76.812961
+151003,Lima,Yauyos,Allauca,Allauca — Lima,Sierra,517.722,-12.63448,-76.036271
+151009,Lima,Yauyos,Chocos,Chocos — Lima,Sierra,212.1528,-12.92716,-75.91438
+151010,Lima,Yauyos,Cochas,Cochas — Lima,Sierra,38.279,-12.285198,-76.19457
+151013,Lima,Yauyos,Huampara,Huampara — Lima,Sierra,54.0191,-12.35766,-76.185142
+151022,Lima,Yauyos,Omas,Omas — Lima,Costa,294.394,-12.485914,-76.282949
+151025,Lima,Yauyos,Quinocay,Quinocay — Lima,Sierra,157.4141,-12.340706,-76.280176
+151027,Lima,Yauyos,San Pedro de Pilas,San Pedro de Pilas — Lima,Sierra,100.3309,-12.497353,-76.190778
+151029,Lima,Yauyos,Tauripampa,Tauripampa — Lima,Sierra,530.3562,-12.688838,-76.183834
+170201,Madre de Dios,Manu,Manu,Manu — Madre de Dios,Selva,8718.1081,-12.387041,-71.511565
+170203,Madre de Dios,Manu,Madre de Dios,Madre de Dios — Madre de Dios,Selva,7882.6139,-12.667492,-70.634097
+170204,Madre de Dios,Manu,Huepetuhe,Huepetuhe — Madre de Dios,Selva,1530.4344,-12.998513,-70.673877
+180102,Moquegua,Mariscal Nieto,Carumas,Carumas — Moquegua,Sierra,2275.7528,-16.711113,-70.272325
+180105,Moquegua,Mariscal Nieto,San Cristobal,San Cristobal — Moquegua,Sierra,541.9666,-16.669794,-70.666221
+180202,Moquegua,General Sanchez Cerro,Chojata,Chojata — Moquegua,Sierra,862.4253,-16.445644,-70.536833
+180204,Moquegua,General Sanchez Cerro,Ichuña,Ichuña — Moquegua,Sierra,1003.8698,-16.202079,-70.490513
+180206,Moquegua,General Sanchez Cerro,Lloque,Lloque — Moquegua,Sierra,256.456,-16.297788,-70.636843
+180207,Moquegua,General Sanchez Cerro,Matalaque,Matalaque — Moquegua,Sierra,564.6524,-16.545333,-70.829367
+180210,Moquegua,General Sanchez Cerro,Ubinas,Ubinas — Moquegua,Sierra,883.7242,-16.211722,-70.781152
+180211,Moquegua,General Sanchez Cerro,Yunga,Yunga — Moquegua,Sierra,111.2397,-16.2178,-70.658741
+210101,Puno,Puno,Puno,Puno — Puno,Sierra,462.8926,-15.899165,-70.041452
+210102,Puno,Puno,Acora,Acora — Puno,Sierra,1929.806,-16.287519,-69.90825
+210104,Puno,Puno,Atuncolla,Atuncolla — Puno,Sierra,131.2897,-15.677615,-70.155844
+210105,Puno,Puno,Capachica,Capachica — Puno,Sierra,104.5297,-15.604054,-69.831713
+210106,Puno,Puno,Chucuito,Chucuito — Puno,Sierra,116.0297,-15.933251,-69.909646
+210107,Puno,Puno,Coata,Coata — Puno,Sierra,100.22,-15.562326,-69.965563
+210108,Puno,Puno,Huata,Huata — Puno,Sierra,129.4324,-15.623749,-69.994562
+210109,Puno,Puno,Mañazo,Mañazo — Puno,Sierra,412.1525,-15.888795,-70.394612
+210110,Puno,Puno,Paucarcolla,Paucarcolla — Puno,Sierra,174.7324,-15.725087,-70.0737
+210111,Puno,Puno,Pichacani,Pichacani — Puno,Sierra,1647.1049,-16.252111,-70.168212
+210112,Puno,Puno,Plateria,Plateria — Puno,Sierra,246.1135,-15.961431,-69.873214
+210113,Puno,Puno,San Antonio,San Antonio — Puno,Sierra,338.7087,-16.09369,-70.322404
+210114,Puno,Puno,Tiquillaca,Tiquillaca — Puno,Sierra,491.5661,-15.926509,-70.287871
+210115,Puno,Puno,Vilque,Vilque — Puno,Sierra,195.6935,-15.787536,-70.261328
+210201,Puno,Azangaro,Azangaro,Azangaro — Puno,Sierra,724.2164,-14.861834,-70.150334
+210202,Puno,Azangaro,Achaya,Achaya — Puno,Sierra,127.1501,-15.237113,-70.172886
+210203,Puno,Azangaro,Arapa,Arapa — Puno,Sierra,338.0429,-15.079646,-70.093121
+210204,Puno,Azangaro,Asillo,Asillo — Puno,Sierra,405.4956,-14.727427,-70.357598
+210205,Puno,Azangaro,Caminaca,Caminaca — Puno,Sierra,118.5251,-15.295464,-70.090296
+210206,Puno,Azangaro,Chupa,Chupa — Puno,Sierra,152.9196,-15.111566,-69.932585
+210207,Puno,Azangaro,José Domingo Choquehuanca,José Domingo Choquehuanca — Puno,Sierra,67.2502,-15.035399,-70.331273
+210208,Puno,Azangaro,Muñani,Muñani — Puno,Sierra,788.7186,-14.68367,-69.965906
+210209,Puno,Azangaro,Potoni,Potoni — Puno,Sierra,625.3941,-14.413623,-70.055605
+210210,Puno,Azangaro,Saman,Saman — Puno,Sierra,204.7904,-15.293629,-70.026775
+210211,Puno,Azangaro,San Anton,San Anton — Puno,Sierra,518.2255,-14.519621,-70.250263
+210212,Puno,Azangaro,San José,San José — Puno,Sierra,399.3636,-14.670165,-70.16211
+210213,Puno,Azangaro,San Juan de Salinas,San Juan de Salinas — Puno,Sierra,105.1838,-14.996841,-70.118525
+210214,Puno,Azangaro,Santiago de Pupuja,Santiago de Pupuja — Puno,Sierra,320.4715,-15.080091,-70.248154
+210215,Puno,Azangaro,Tirapata,Tirapata — Puno,Sierra,201.6493,-14.925048,-70.393323
+210301,Puno,Carabaya,Macusani,Macusani — Puno,Sierra,1021.6218,-14.057172,-70.456963
+210302,Puno,Carabaya,Ajoyani,Ajoyani — Puno,Sierra,428.4596,-14.183772,-70.229979
+210303,Puno,Carabaya,Ayapata,Ayapata — Puno,Sierra,2061.8234,-13.534291,-70.142982
+210304,Puno,Carabaya,Coasa,Coasa — Puno,Sierra,3140.2383,-13.661443,-69.834218
+210305,Puno,Carabaya,Corani,Corani — Puno,Sierra,890.4598,-13.908043,-70.659902
+210306,Puno,Carabaya,Crucero,Crucero — Puno,Sierra,860.3869,-14.350805,-69.929338
+210307,Puno,Carabaya,Ituata,Ituata — Puno,Sierra,1265.479,-13.856953,-70.140657
+210308,Puno,Carabaya,Ollachea,Ollachea — Puno,Sierra,713.3886,-13.750203,-70.525429
+210309,Puno,Carabaya,San Gaban,San Gaban — Puno,Selva,749.2316,-13.539604,-70.408714
+210310,Puno,Carabaya,Usicayos,Usicayos — Puno,Sierra,660.5317,-14.147781,-69.967211
+210401,Puno,Chucuito,Juli,Juli — Puno,Sierra,778.2937,-16.33643,-69.529917
+210402,Puno,Chucuito,Desaguadero,Desaguadero — Puno,Sierra,176.0352,-16.612682,-69.088502
+210403,Puno,Chucuito,Huacullani,Huacullani — Puno,Sierra,632.2421,-16.595953,-69.401513
+210404,Puno,Chucuito,Kelluyo,Kelluyo — Puno,Sierra,494.4142,-16.71766,-69.205264
+210405,Puno,Chucuito,Pisacoma,Pisacoma — Puno,Sierra,962.553,-16.947905,-69.435444
+210406,Puno,Chucuito,Pomata,Pomata — Puno,Sierra,404.331,-16.363007,-69.288495
+210407,Puno,Chucuito,Zepita,Zepita — Puno,Sierra,527.4618,-16.498747,-69.189358
+210501,Puno,El Collao,Ilave,Ilave — Puno,Sierra,896.6112,-16.23489,-69.675135
+210502,Puno,El Collao,Capazo,Capazo — Puno,Sierra,1048.6926,-17.097629,-69.713897
+210503,Puno,El Collao,Pilcuyo,Pilcuyo — Puno,Sierra,154.0799,-16.090194,-69.516804
+210504,Puno,El Collao,Santa Rosa,Santa Rosa — Puno,Sierra,2712.134,-16.851668,-69.823344
+210505,Puno,El Collao,Conduriri,Conduriri — Puno,Sierra,850.6195,-16.567668,-69.63087
+210601,Puno,Huancane,Huancane,Huancane — Puno,Sierra,389.8399,-15.184288,-69.823502
+210602,Puno,Huancane,Cojata,Cojata — Puno,Sierra,887.014,-15.015978,-69.446739
+210603,Puno,Huancane,Huatasani,Huatasani — Puno,Sierra,106.8888,-15.024615,-69.804854
+210604,Puno,Huancane,Inchupalla,Inchupalla — Puno,Sierra,298.7499,-15.003532,-69.64588
+210605,Puno,Huancane,Pusi,Pusi — Puno,Sierra,198.8348,-15.444277,-69.972783
+210606,Puno,Huancane,Rosaspata,Rosaspata — Puno,Sierra,307.6117,-15.220267,-69.503168
+210607,Puno,Huancane,Taraco,Taraco — Puno,Sierra,198.2232,-15.308388,-69.949866
+210608,Puno,Huancane,Vilque Chico,Vilque Chico — Puno,Sierra,511.9571,-15.157057,-69.61906
+210701,Puno,Lampa,Lampa,Lampa — Puno,Sierra,664.1053,-15.337771,-70.39903
+210702,Puno,Lampa,Cabanilla,Cabanilla — Puno,Sierra,386.7776,-15.575802,-70.390885
+210703,Puno,Lampa,Calapuja,Calapuja — Puno,Sierra,138.6985,-15.314176,-70.211621
+210704,Puno,Lampa,Nicasio,Nicasio — Puno,Sierra,133.9298,-15.224814,-70.286367
+210705,Puno,Lampa,Ocuviri,Ocuviri — Puno,Sierra,883.4142,-15.181413,-70.846549
+210706,Puno,Lampa,Palca,Palca — Puno,Sierra,497.1526,-15.3031,-70.624484
+210707,Puno,Lampa,Paratia,Paratia — Puno,Sierra,750.6562,-15.449468,-70.682013
+210708,Puno,Lampa,Pucara,Pucara — Puno,Sierra,527.9765,-15.068894,-70.450508
+210709,Puno,Lampa,Santa Lucía,Santa Lucía — Puno,Sierra,1595.2797,-15.584065,-70.616263
+210710,Puno,Lampa,Vilavila,Vilavila — Puno,Sierra,161.8022,-15.179316,-70.644493
+210801,Puno,Melgar,Ayaviri,Ayaviri — Puno,Sierra,1021.7302,-14.934745,-70.619987
+210802,Puno,Melgar,Antauta,Antauta — Puno,Sierra,658.3872,-14.383934,-70.384662
+210803,Puno,Melgar,Cupi,Cupi — Puno,Sierra,217.519,-14.911084,-70.929245
+210804,Puno,Melgar,Llalli,Llalli — Puno,Sierra,229.7362,-14.996796,-70.924026
+210805,Puno,Melgar,Macari,Macari — Puno,Sierra,694.1354,-14.715959,-70.95195
+210806,Puno,Melgar,Ñuñoa,Ñuñoa — Puno,Sierra,2210.9485,-14.377403,-70.711518
+210807,Puno,Melgar,Orurillo,Orurillo — Puno,Sierra,399.262,-14.699644,-70.49915
+210808,Puno,Melgar,Santa Rosa,Santa Rosa — Puno,Sierra,807.1625,-14.583764,-70.822309
+210809,Puno,Melgar,Umachiri,Umachiri — Puno,Sierra,333.0922,-14.885035,-70.74369
+210901,Puno,Moho,Moho,Moho — Puno,Sierra,509.3378,-15.342749,-69.492567
+210902,Puno,Moho,Conima,Conima — Puno,Sierra,67.913,-15.454285,-69.414965
+210903,Puno,Moho,Huayrapata,Huayrapata — Puno,Sierra,407.9355,-15.276451,-69.286719
+210904,Puno,Moho,Tilali,Tilali — Puno,Sierra,52.7155,-15.488467,-69.331599
+211001,Puno,San Antonio de Putina,Putina,Putina — Puno,Sierra,1043.0755,-14.721165,-69.797544
+211002,Puno,San Antonio de Putina,Ananea,Ananea — Puno,Sierra,972.0844,-14.681738,-69.503864
+211003,Puno,San Antonio de Putina,Pedro Vilca Apaza,Pedro Vilca Apaza — Puno,Sierra,143.6397,-15.018024,-69.904046
+211004,Puno,San Antonio de Putina,Quilcapuncu,Quilcapuncu — Puno,Sierra,527.7045,-14.848443,-69.633264
+211005,Puno,San Antonio de Putina,Sina,Sina — Puno,Sierra,469.6341,-14.491121,-69.208837
+211101,Puno,San Roman,Juliaca,Juliaca — Puno,Sierra,396.5415,-15.445291,-70.231412
+211102,Puno,San Roman,Cabana,Cabana — Puno,Sierra,193.9459,-15.644715,-70.268486
+211103,Puno,San Roman,Cabanillas,Cabanillas — Puno,Sierra,1274.3359,-15.826675,-70.643354
+211104,Puno,San Roman,Caracoto,Caracoto — Puno,Sierra,279.072,-15.553687,-70.082559
+211105,Puno,San Roman,San Miguel,San Miguel — Puno,Sierra,121.5605,-15.409526,-70.133176
+211201,Puno,Sandia,Sandia,Sandia — Puno,Sierra,706.5347,-14.31137,-69.435344
+211202,Puno,Sandia,Cuyocuyo,Cuyocuyo — Puno,Sierra,515.6245,-14.53526,-69.554953
+211203,Puno,Sandia,Limbani,Limbani — Puno,Sierra,2410.4316,-13.838549,-69.598373
+211204,Puno,Sandia,Patambuco,Patambuco — Puno,Sierra,475.1877,-14.300759,-69.635399
+211205,Puno,Sandia,Phara,Phara — Puno,Sierra,435.7086,-14.076933,-69.569353
+211206,Puno,Sandia,Quiaca,Quiaca — Puno,Sierra,416.5235,-14.449659,-69.349586
+211207,Puno,Sandia,San Juan del Oro,San Juan del Oro — Puno,Selva,203.6192,-14.200588,-69.096453
+211208,Puno,Sandia,Yanahuaya,Yanahuaya — Puno,Selva,651.7298,-14.344026,-69.116598
+211209,Puno,Sandia,Alto Inambari,Alto Inambari — Puno,Selva,1372.0729,-14.040147,-69.298112
+211210,Puno,Sandia,San Pedro de Putina Punco,San Pedro de Putina Punco — Puno,Selva,5590.0069,-13.614501,-69.22362
+211301,Puno,Yunguyo,Yunguyo,Yunguyo — Puno,Sierra,176.2698,-16.277954,-69.119904
+211303,Puno,Yunguyo,Copani,Copani — Puno,Sierra,59.8048,-16.380264,-69.052643
+211304,Puno,Yunguyo,Cuturapi,Cuturapi — Puno,Sierra,23.9205,-16.294084,-69.183056
+211305,Puno,Yunguyo,Ollaraya,Ollaraya — Puno,Sierra,27.4078,-16.23388,-68.994405
+211306,Puno,Yunguyo,Tinicachi,Tinicachi — Puno,Sierra,4.1492,-16.197377,-68.969903
+211307,Puno,Yunguyo,Unicachi,Unicachi — Puno,Sierra,8.09,-16.222318,-68.97294
+230107,Tacna,Tacna,Palca,Palca — Tacna,Sierra,1450.883,-17.680828,-69.861887
+230201,Tacna,Candarave,Candarave,Candarave — Tacna,Sierra,1389.0982,-17.056435,-70.196076
+230401,Tacna,Tarata,Tarata,Tarata — Tacna,Sierra,883.311,-17.3697,-69.707529
+230406,Tacna,Tarata,Susapaya,Susapaya — Tacna,Sierra,361.3305,-17.2033,-70.017725
+230408,Tacna,Tarata,Ticaco,Ticaco — Tacna,Sierra,357.6626,-17.343531,-69.978295
+990201,Puno,Lago de Arapa,Lago de Arapa,Lago de Arapa — Puno,Sierra,134.0951,-15.165725,-70.056808
+990202,Puno,Lago Titicaca,Lago Titicaca,Lago Titicaca — Puno,Sierra,5161.7704,-15.766651,-69.8627
+990204,Ayacucho,Laguna de Parinacochas,Laguna de Parinacochas,Laguna de Parinacochas — Ayacucho,Sierra,67.3645,-15.290642,-73.691528
+990205,Cusco,Laguna Languilayo,Laguna Langui Layo,Laguna Langui Layo — Cusco,Sierra,54.2587,-14.478608,-71.220918
+990207,Puno,Laguna Umayo,Laguna Umayo,Laguna Umayo — Puno,Sierra,29.79,-15.735692,-70.180584

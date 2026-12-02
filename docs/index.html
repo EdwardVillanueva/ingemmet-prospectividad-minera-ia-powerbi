@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prospectividad Mineral con IA en Perú — INGEMMET / GEOCATMIN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="loadingOverlay" class="loading-overlay">
+    <div class="loader-card">
+      <div class="spinner"></div>
+      <div class="loader-title">Cargando Analítica Geoespacial INGEMMET</div>
+      <div id="loadingText" class="loader-sub">Descargando 14 modelos IA, 630 distritos, grilla 2.5 km y catastro minero...</div>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-brand">
+      <div class="brand-badge">IA · GEOCATMIN</div>
+      <div>
+        <h1>PROSPECTIVIDAD MINERAL CON IA EN PERÚ</h1>
+        <p class="subtitle">INGEMMET (14 Modelos Oficiales · 3 Estudios) · 630 Distritos · 14 Departamentos · Cartera MINEM 2025–2026</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <nav class="tabs" id="navTabs" role="tablist">
+        <button class="tab-btn active" data-page="01">01 | Resumen Ejecutivo</button>
+        <button class="tab-btn" data-page="02">02 | Radar Greenfield</button>
+        <button class="tab-btn" data-page="03">03 | Minerales Críticos</button>
+        <button class="tab-btn" data-page="04">04 | Catastro y Competencia</button>
+        <button class="tab-btn" data-page="05">05 | Cartera MINEM 2026</button>
+      </nav>
+      <a class="repo-link" href="https://github.com/EdwardVillanueva/ingemmet-prospectividad-minera-ia-powerbi" target="_blank" rel="noopener noreferrer">
+        GitHub + Power BI (.pbip)
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- PAGE 01: RESUMEN EJECUTIVO -->
+    <section id="page-01" class="page active">
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label for="p1-cat">Categoría Mineral</label>
+          <select id="p1-cat"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p1-min">Mineral / Modelo IA</label>
+          <select id="p1-min"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p1-dep">Departamento</label>
+          <select id="p1-dep"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p1-cls">Clasificación Exploratoria</label>
+          <select id="p1-cls"></select>
+        </div>
+        <button class="reset-btn" data-reset="01">Restablecer filtros</button>
+      </div>
+
+      <div class="kpi-row kpi-5">
+        <div class="kpi-card">
+          <span class="kpi-label">Área Muy Alta (&gt;= P90)</span>
+          <span class="kpi-value c-navy" id="p1-k1">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Área Libre P90 (Oportunidad)</span>
+          <span class="kpi-value c-emerald" id="p1-k2">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">% Terreno Libre en P90</span>
+          <span class="kpi-value c-emerald" id="p1-k3">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Distritos Greenfield Prioritarios</span>
+          <span class="kpi-value c-amber" id="p1-k4">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Favorabilidad Máxima IA</span>
+          <span class="kpi-value c-cobalt" id="p1-k5">—</span>
+        </div>
+      </div>
+
+      <div class="grid-p1">
+        <div class="panel map-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Mapa Coroplético Distrital por Estrategia Exploratoria</h2>
+              <span class="panel-sub">630 distritos cubiertos · Color según clasificación dominante e Índice de Oportunidad (IOI)</span>
+            </div>
+            <div class="legend-inline">
+              <span class="leg-item"><i class="dot" style="background:#059669"></i>Greenfield</span>
+              <span class="leg-item"><i class="dot" style="background:#D97706"></i>Oport. Sec. / Brownfield</span>
+              <span class="leg-item"><i class="dot" style="background:#1E40AF"></i>Consolidada</span>
+              <span class="leg-item"><i class="dot" style="background:#DC2626"></i>ANP/ANAP</span>
+              <span class="leg-item"><i class="dot" style="background:#CBD5E1"></i>Sin P90</span>
+            </div>
+          </div>
+          <div id="map-01" class="map-box"></div>
+        </div>
+
+        <div class="right-col-stack">
+          <div class="panel chart-panel">
+            <div class="panel-header">
+              <h2>Top 12 Oportunidades por Índice IOI (0–100)</h2>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="chart-p1-ioi"></canvas>
+            </div>
+          </div>
+          <div class="panel chart-panel">
+            <div class="panel-header">
+              <h2>Brecha Territorial &gt;= P90 por Mineral (Libre vs. Concesionado vs. ANP)</h2>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="chart-p1-gap"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 02: RADAR GREENFIELD -->
+    <section id="page-02" class="page">
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label for="p2-mac">Macrorregión</label>
+          <select id="p2-mac"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p2-dep">Departamento</label>
+          <select id="p2-dep"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p2-min">Mineral / Modelo IA</label>
+          <select id="p2-min"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p2-cls">Clasificación Exploratoria</label>
+          <select id="p2-cls"></select>
+        </div>
+        <button class="reset-btn" data-reset="02">Restablecer filtros</button>
+      </div>
+
+      <div class="kpi-row kpi-4">
+        <div class="kpi-card">
+          <span class="kpi-label">Área Libre P90 Filtrada (km²)</span>
+          <span class="kpi-value c-emerald" id="p2-k1">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">% Terreno Libre sobre P90</span>
+          <span class="kpi-value c-emerald" id="p2-k2">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Distritos Greenfield Prioritarios</span>
+          <span class="kpi-value c-amber" id="p2-k3">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">IOI Promedio (P90 &gt; 0)</span>
+          <span class="kpi-value c-cobalt" id="p2-k4">—</span>
+        </div>
+      </div>
+
+      <div class="grid-2col">
+        <div class="panel map-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Radar Espacial de Terreno Libre &gt;= P90</h2>
+              <span class="panel-sub">Polígonos y burbujas proporcionales al área libre sin concesiones ni ANP</span>
+            </div>
+          </div>
+          <div id="map-02" class="map-box"></div>
+        </div>
+
+        <div class="right-col-stack">
+          <div class="panel chart-panel sm">
+            <div class="panel-header">
+              <h2>Top 12 Distritos por Área Libre &gt;= P90 (km²)</h2>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="chart-p2-lib"></canvas>
+            </div>
+          </div>
+          <div class="panel table-panel">
+            <div class="panel-header">
+              <h2>Ranking Detallado de Oportunidades Distritales</h2>
+              <div class="table-controls">
+                <input type="text" id="p2-search" class="search-input" placeholder="Buscar distrito o mineral..." />
+                <select id="p2-sort" class="mini-select">
+                  <option value="ioi">Orden: IOI</option>
+                  <option value="lib">Orden: Área Libre (km²)</option>
+                </select>
+              </div>
+            </div>
+            <div class="table-scroll">
+              <table id="tbl-p2">
+                <thead>
+                  <tr>
+                    <th>Distrito — Depto.</th>
+                    <th>Mineral</th>
+                    <th>Clasificación</th>
+                    <th class="num">Libre km²</th>
+                    <th class="num">% Libre</th>
+                    <th class="num">Fav. IA</th>
+                    <th class="num">IOI</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 03: MINERALES CRÍTICOS Y SINERGIAS -->
+    <section id="page-03" class="page">
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label for="p3-dep">Departamento (Costa Central)</label>
+          <select id="p3-dep"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p3-est">Estado Territorial</label>
+          <select id="p3-est"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p3-conv">Categoría de Convergencia</label>
+          <select id="p3-conv"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p3-gf">Solo Oportunidad Greenfield</label>
+          <select id="p3-gf"></select>
+        </div>
+        <button class="reset-btn" data-reset="03">Restablecer filtros</button>
+      </div>
+
+      <div class="kpi-row kpi-4">
+        <div class="kpi-card">
+          <span class="kpi-label">Celdas Evaluadas (2.5 × 2.5 km)</span>
+          <span class="kpi-value c-navy" id="p3-k1">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Celdas Greenfield &gt;= P90</span>
+          <span class="kpi-value c-emerald" id="p3-k2">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Hotspots Críticos (&gt;= 3 min. P90)</span>
+          <span class="kpi-value c-amber" id="p3-k3">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Sinergia Máxima (Pearson r)</span>
+          <span class="kpi-value c-cobalt" id="p3-k4">—</span>
+        </div>
+      </div>
+
+      <div class="grid-2col">
+        <div class="panel map-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Grilla Multimineral de Franja Costera Central (13,882 celdas)</h2>
+              <span class="panel-sub">Celdas 2.5 × 2.5 km coloreadas por convergencia polimetálica en los 8 modelos costeros</span>
+            </div>
+            <div class="legend-inline">
+              <span class="leg-item"><i class="dot" style="background:#D97706"></i>Hotspot &gt;=3 P90</span>
+              <span class="leg-item"><i class="dot" style="background:#1E40AF"></i>Dual 2 P90</span>
+              <span class="leg-item"><i class="dot" style="background:#059669"></i>1 P90 (o Greenfield)</span>
+              <span class="leg-item"><i class="dot" style="background:#94A3B8"></i>Fondo</span>
+            </div>
+          </div>
+          <div id="map-03" class="map-box"></div>
+        </div>
+
+        <div class="panel heatmap-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Matriz de Correlación Polimetálica 8 × 8 (Pearson r)</h2>
+              <span class="panel-sub">Co-ocurrencia espacial en la Franja Costera Central (destaca Co ↔ IOCG r=0.523, Co ↔ U r=0.513)</span>
+            </div>
+          </div>
+          <div id="heatmap-03" class="heatmap-wrap"></div>
+          <div class="synergy-notes" id="p3-top-pairs"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 04: CATASTRO Y COMPETENCIA -->
+    <section id="page-04" class="page">
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label for="p4-min">Mineral / Modelo IA</label>
+          <select id="p4-min"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p4-dep">Departamento</label>
+          <select id="p4-dep"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p4-est">Estado Catastral</label>
+          <select id="p4-est"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p4-sust">Sustancia</label>
+          <select id="p4-sust"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p4-tipo">Tipo de Titular</label>
+          <select id="p4-tipo"></select>
+        </div>
+        <button class="reset-btn" data-reset="04">Restablecer filtros</button>
+      </div>
+
+      <div class="kpi-row kpi-4">
+        <div class="kpi-card">
+          <span class="kpi-label">Concesiones Únicas (&gt;= P85)</span>
+          <span class="kpi-value c-navy" id="p4-k1">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Hectáreas Acumuladas en &gt;= P90</span>
+          <span class="kpi-value c-amber" id="p4-k2">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Titulares / Empresas Activas</span>
+          <span class="kpi-value c-cobalt" id="p4-k3">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Área Concesionada P90 (km²)</span>
+          <span class="kpi-value c-navy" id="p4-k4">—</span>
+        </div>
+      </div>
+
+      <div class="grid-p4">
+        <div class="panel chart-panel sm">
+          <div class="panel-header">
+            <h2>Top 12 Titulares Mineros por Hectáreas en &gt;= P90 (excl. Entidades Públicas)</h2>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="chart-p4-tit"></canvas>
+          </div>
+        </div>
+        <div class="panel chart-panel sm">
+          <div class="panel-header">
+            <h2>Distribución por Estado Catastral y Sustancia</h2>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="chart-p4-est"></canvas>
+          </div>
+        </div>
+
+        <div class="panel table-panel full-span">
+          <div class="panel-header">
+            <h2>Explorador de Concesiones Mineras en Zonas de Alta Favorabilidad (&gt;= P85)</h2>
+            <div class="table-controls">
+              <span id="p4-table-info" class="table-meta"></span>
+              <input type="text" id="p4-search" class="search-input" placeholder="Buscar CODIGOU, concesión o titular..." />
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table id="tbl-p4">
+              <thead>
+                <tr>
+                  <th>CODIGOU</th>
+                  <th>Concesión</th>
+                  <th>Titular</th>
+                  <th>Tipo Titular</th>
+                  <th>Estado</th>
+                  <th>Sustancia</th>
+                  <th>Depto.</th>
+                  <th>Mineral IA</th>
+                  <th class="num">Ha en P90</th>
+                  <th class="num">Fav. Máx</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 05: CARTERA MINEM 2026 -->
+    <section id="page-05" class="page">
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label for="p5-dep">Departamento</label>
+          <select id="p5-dep"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p5-et">Etapa de Inversión</label>
+          <select id="p5-et"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p5-p90">¿Validado en P90 IA?</label>
+          <select id="p5-p90"></select>
+        </div>
+        <div class="filter-group">
+          <label for="p5-tr">Tipo de Registro</label>
+          <select id="p5-tr"></select>
+        </div>
+        <button class="reset-btn" data-reset="05">Restablecer filtros</button>
+      </div>
+
+      <div class="kpi-row kpi-5">
+        <div class="kpi-card">
+          <span class="kpi-label">Proyectos Evaluados</span>
+          <span class="kpi-value c-navy" id="p5-k1">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Proyectos en Anomalía &gt;= P90</span>
+          <span class="kpi-value c-emerald" id="p5-k2">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">% Validados por IA (&gt;= P90)</span>
+          <span class="kpi-value c-emerald" id="p5-k3">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Inversión 2025–26 (US$ M)</span>
+          <span class="kpi-value c-cobalt" id="p5-k4">—</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Exploración 2025–26 (US$ M)</span>
+          <span class="kpi-value c-amber" id="p5-k5">—</span>
+        </div>
+      </div>
+
+      <div class="grid-2col">
+        <div class="panel map-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Mapa de Operaciones y Proyectos MINEM por Favorabilidad IA</h2>
+              <span class="panel-sub">56 proyectos evaluados dentro de la cobertura de los 14 modelos oficiales</span>
+            </div>
+            <div class="legend-inline">
+              <span class="leg-item"><i class="dot" style="background:#059669"></i>En Anomalía P90 (Sí)</span>
+              <span class="leg-item"><i class="dot" style="background:#64748B"></i>Fuera de P90 (No)</span>
+            </div>
+          </div>
+          <div id="map-05" class="map-box"></div>
+        </div>
+
+        <div class="panel table-panel tall">
+          <div class="panel-header">
+            <h2>Detalle de Operaciones y Proyectos Evaluados (MINEM / INGEMMET)</h2>
+            <input type="text" id="p5-search" class="search-input" placeholder="Buscar proyecto o metal..." />
+          </div>
+          <div class="table-scroll">
+            <table id="tbl-p5">
+              <thead>
+                <tr>
+                  <th>Unidad / Proyecto</th>
+                  <th>Etapa</th>
+                  <th>Depto.</th>
+                  <th>Metales</th>
+                  <th>Modelo IA</th>
+                  <th class="num">Fav. IA</th>
+                  <th>P90</th>
+                  <th class="num">Inv. US$M</th>
+                  <th class="num">Exp. US$M</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-bar">
+    <span>Fuente oficial: <strong>INGEMMET / GEOCATMIN</strong> &amp; <strong>MINEM 2025–2026</strong> · Modelos IA (RF, SVM, Redes Neuronales)</span>
+    <span>Nota metodológica: Los percentiles de favorabilidad geológica predictiva orientan exploración y capital; no constituyen reservas certificadas ni reemplazan validación en campo.</span>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

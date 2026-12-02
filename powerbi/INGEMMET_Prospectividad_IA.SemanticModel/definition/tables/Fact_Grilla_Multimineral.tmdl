@@ -1,0 +1,170 @@
+table Fact_Grilla_Multimineral
+	lineageTag: 0e71d81f-16df-5588-8460-5ad9f4030cd8
+
+	column Celda_ID
+		dataType: string
+		summarizeBy: none
+		lineageTag: e4693a6a-d499-555c-840a-ed43540771ef
+		sourceColumn: Celda_ID
+
+	column Latitud
+		dataType: double
+		dataCategory: Latitude
+		summarizeBy: none
+		lineageTag: a1897019-f407-5bdd-814d-20475d008860
+		sourceColumn: Latitud
+
+	column Longitud
+		dataType: double
+		dataCategory: Longitude
+		summarizeBy: none
+		lineageTag: 52649e4b-665e-5425-be58-75469d95129a
+		sourceColumn: Longitud
+
+	column UBIGEO
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 1da663bf-0a5f-5f14-887d-6f8655376c17
+		sourceColumn: UBIGEO
+
+	column Departamento
+		dataType: string
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		lineageTag: 69702cfc-0058-552f-8424-56c1887f59b6
+		sourceColumn: Departamento
+
+	column Provincia
+		dataType: string
+		dataCategory: County
+		summarizeBy: none
+		lineageTag: 7e0562f9-8401-5920-bab5-4001d8a553d8
+		sourceColumn: Provincia
+
+	column Distrito
+		dataType: string
+		dataCategory: City
+		summarizeBy: none
+		lineageTag: e0b07047-93e1-567f-9ae5-eaf3b4e49907
+		sourceColumn: Distrito
+
+	column Score_Au_IRD
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: dbd5e367-7ff1-56d7-a466-4c81ab6ef2ec
+		sourceColumn: Score_Au_IRD
+
+	column Score_Co
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 70710b84-a1f8-53e6-9fce-f1eeb709ef07
+		sourceColumn: Score_Co
+
+	column Score_Ni
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 7dfe240d-55ab-5c66-b198-c1c916596699
+		sourceColumn: Score_Ni
+
+	column Score_TREO
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 27ab8605-07ae-521c-b7db-32f76ed7d72f
+		sourceColumn: Score_TREO
+
+	column Score_U
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 10ae3273-e0b5-5af4-bf3e-2317a91d139b
+		sourceColumn: Score_U
+
+	column Score_As
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 0f0fb7b5-d288-5be8-a9ea-0d9320f9fb0d
+		sourceColumn: Score_As
+
+	column Score_VMS
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 247ebe6d-3a43-5936-8cc9-edb88c9d6903
+		sourceColumn: Score_VMS
+
+	column Score_IOCG
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: bcbbaf64-a70d-57a3-a474-c7aacba6dc04
+		sourceColumn: Score_IOCG
+
+	column Conteo_Minerales_P85
+		dataType: int64
+		summarizeBy: none
+		lineageTag: cf799bd5-15c3-55ca-b6ee-1f57ad3d398d
+		sourceColumn: Conteo_Minerales_P85
+
+	column Conteo_Minerales_P90
+		dataType: int64
+		summarizeBy: none
+		lineageTag: 754d7575-7f62-508c-ac4b-9f29c5a7acb7
+		sourceColumn: Conteo_Minerales_P90
+
+	column Indice_Multimineral
+		dataType: double
+		summarizeBy: none
+		lineageTag: 12fe17c4-9f2b-5e2e-9c51-6cd9e993d0e9
+		sourceColumn: Indice_Multimineral
+
+	column Mineral_Dominante
+		dataType: string
+		summarizeBy: none
+		lineageTag: 1fc76eb6-c570-5fd2-bcf1-a10f5dab66e3
+		sourceColumn: Mineral_Dominante
+
+	column En_Concesion_Vigente
+		dataType: string
+		summarizeBy: none
+		lineageTag: 3dbcca94-bbc7-5614-b747-503148b72352
+		sourceColumn: En_Concesion_Vigente
+
+	column En_ANP_ANAP
+		dataType: string
+		summarizeBy: none
+		lineageTag: 5a14019c-b30b-531f-a8c3-1b7c0a035fca
+		sourceColumn: En_ANP_ANAP
+
+	column Estado_Territorial
+		dataType: string
+		summarizeBy: none
+		lineageTag: 6554e1ab-a915-5991-a0a1-0d399f2d67cc
+		sourceColumn: Estado_Territorial
+
+	column Es_Oportunidad_Greenfield
+		dataType: string
+		summarizeBy: none
+		lineageTag: 8bde8953-b1fa-51c1-9151-57ccb4bff7ad
+		sourceColumn: Es_Oportunidad_Greenfield
+
+	column Categoria_Convergencia
+		dataType: string
+		summarizeBy: none
+		lineageTag: b3a4a508-3e3c-53d4-99a8-9f2029098d71
+		sourceColumn: Categoria_Convergencia
+
+	partition 'Fact_Grilla_Multimineral' = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\Fact_Grilla_Multimineral.csv"), [Delimiter=",", Columns=24, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				TypedTable = Table.TransformColumnTypes(PromotedHeaders, {{"Celda_ID", type text}, {"Latitud", type number}, {"Longitud", type number}, {"UBIGEO", type text}, {"Departamento", type text}, {"Provincia", type text}, {"Distrito", type text}, {"Score_Au_IRD", type number}, {"Score_Co", type number}, {"Score_Ni", type number}, {"Score_TREO", type number}, {"Score_U", type number}, {"Score_As", type number}, {"Score_VMS", type number}, {"Score_IOCG", type number}, {"Conteo_Minerales_P85", Int64.Type}, {"Conteo_Minerales_P90", Int64.Type}, {"Indice_Multimineral", type number}, {"Mineral_Dominante", type text}, {"En_Concesion_Vigente", type text}, {"En_ANP_ANAP", type text}, {"Estado_Territorial", type text}, {"Es_Oportunidad_Greenfield", type text}, {"Categoria_Convergencia", type text}}, "en-US")
+			in
+				TypedTable

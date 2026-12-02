@@ -1,0 +1,11 @@
+numpy
+pandas
+pyarrow
+requests
+truststore
+shapely
+pyproj
+rasterio
+geopandas
+pyogrio
+rasterstats

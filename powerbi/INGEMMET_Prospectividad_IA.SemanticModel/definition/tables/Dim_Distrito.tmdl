@@ -1,0 +1,72 @@
+table Dim_Distrito
+	lineageTag: 5816620e-0ac0-57e8-9c23-6aefac590417
+
+	column UBIGEO
+		dataType: string
+		summarizeBy: none
+		lineageTag: f7f66b1a-2f91-5afd-a791-acc38b656c86
+		sourceColumn: UBIGEO
+
+	column Departamento
+		dataType: string
+		isHidden
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		lineageTag: 75d760dd-cfca-53ca-adfe-891829d300d5
+		sourceColumn: Departamento
+
+	column Provincia
+		dataType: string
+		dataCategory: County
+		summarizeBy: none
+		lineageTag: 7dae029f-16af-5124-bfdc-e1671abbd98f
+		sourceColumn: Provincia
+
+	column Distrito
+		dataType: string
+		dataCategory: City
+		summarizeBy: none
+		lineageTag: 773994bc-5c57-5f30-9bf2-6fc1a3b7f19a
+		sourceColumn: Distrito
+
+	column Distrito_Completo
+		dataType: string
+		summarizeBy: none
+		lineageTag: 7d1357be-bb25-5c24-b82e-5fbfeb101e71
+		sourceColumn: Distrito_Completo
+
+	column Region_Natural
+		dataType: string
+		summarizeBy: none
+		lineageTag: d7eb9911-6c0f-567e-9a0c-421ca4f75da6
+		sourceColumn: Region_Natural
+
+	column Area_Distrito_km2
+		dataType: double
+		summarizeBy: sum
+		lineageTag: 04c43483-0d12-5407-acb9-44354edd44b3
+		sourceColumn: Area_Distrito_km2
+
+	column Latitud
+		dataType: double
+		dataCategory: Latitude
+		summarizeBy: none
+		lineageTag: 8b4bf7a0-4fc2-574b-a5f0-fddf177849e4
+		sourceColumn: Latitud
+
+	column Longitud
+		dataType: double
+		dataCategory: Longitude
+		summarizeBy: none
+		lineageTag: a492307c-d82f-56b4-b501-693d5023006d
+		sourceColumn: Longitud
+
+	partition 'Dim_Distrito' = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\Dim_Distrito.csv"), [Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				TypedTable = Table.TransformColumnTypes(PromotedHeaders, {{"UBIGEO", type text}, {"Departamento", type text}, {"Provincia", type text}, {"Distrito", type text}, {"Distrito_Completo", type text}, {"Region_Natural", type text}, {"Area_Distrito_km2", type number}, {"Latitud", type number}, {"Longitud", type number}}, "en-US")
+			in
+				TypedTable

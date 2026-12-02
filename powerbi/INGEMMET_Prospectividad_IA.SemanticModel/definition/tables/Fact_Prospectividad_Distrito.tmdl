@@ -1,0 +1,151 @@
+table Fact_Prospectividad_Distrito
+	lineageTag: 18ef046f-2ded-5d6b-be8d-8632c0e76d7d
+
+	column UBIGEO
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 05a916d4-de7c-5bd0-8524-73233f5df366
+		sourceColumn: UBIGEO
+
+	column Mineral_ID
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 982ba03b-ad39-5611-8ca7-e8e8ba2449d0
+		sourceColumn: Mineral_ID
+
+	column Pixel_Count
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 965ab079-5d0b-56d4-93c0-9010dd6b52e7
+		sourceColumn: Pixel_Count
+
+	column Area_Evaluada_km2
+		dataType: double
+		formatString: #,##0.0
+		summarizeBy: sum
+		lineageTag: c255e3d1-1b56-5bd7-b94f-39e210e73bcd
+		sourceColumn: Area_Evaluada_km2
+
+	column Percentil_Promedio
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 470cbb6d-6741-52a9-9d98-6625bfa157d1
+		sourceColumn: Percentil_Promedio
+
+	column Percentil_Mediana
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: e566309b-0666-566d-9d5a-2987c947e466
+		sourceColumn: Percentil_Mediana
+
+	column Percentil_P90
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 62e5e9f6-5661-56be-b439-b283d19490b7
+		sourceColumn: Percentil_P90
+
+	column Percentil_Max
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 85613c4d-80e6-5db8-98ea-eacfdf36944b
+		sourceColumn: Percentil_Max
+
+	column Area_Alta_km2
+		dataType: double
+		summarizeBy: sum
+		lineageTag: 8adeb08a-2fa6-55bc-9f14-1e6cef65011a
+		sourceColumn: Area_Alta_km2
+
+	column Area_Muy_Alta_km2
+		dataType: double
+		formatString: #,##0.0
+		summarizeBy: sum
+		lineageTag: 2e629c74-d8b9-556a-a333-35fd36fae0df
+		sourceColumn: Area_Muy_Alta_km2
+
+	column Area_Extrema_km2
+		dataType: double
+		summarizeBy: sum
+		lineageTag: 225bb8ec-023b-59d0-8c2d-ea1efd08e51a
+		sourceColumn: Area_Extrema_km2
+
+	column Area_P90_Libre_km2
+		dataType: double
+		formatString: #,##0.0
+		summarizeBy: sum
+		lineageTag: 0928cb22-f1a3-5d1e-b35d-7728f1e9515a
+		sourceColumn: Area_P90_Libre_km2
+
+	column Area_P90_Concesionada_km2
+		dataType: double
+		summarizeBy: sum
+		lineageTag: 5add06dd-50b5-553d-aacc-e4afd53b4d07
+		sourceColumn: Area_P90_Concesionada_km2
+
+	column Area_P90_ANP_km2
+		dataType: double
+		summarizeBy: sum
+		lineageTag: bbb0bc91-087a-5eeb-87f6-79e0a8feb548
+		sourceColumn: Area_P90_ANP_km2
+
+	column Pct_Distrito_Muy_Alto
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: e3f2c5e8-0193-5fcd-b0fb-a1fde9c2d15b
+		sourceColumn: Pct_Distrito_Muy_Alto
+
+	column Pct_P90_Libre
+		dataType: double
+		formatString: 0.0%
+		summarizeBy: none
+		lineageTag: 49339ffc-d72e-5379-942f-b22d66b19de4
+		sourceColumn: Pct_P90_Libre
+
+	column Clase_Predominante
+		dataType: string
+		summarizeBy: none
+		lineageTag: 9c5e1caf-75a5-5c3d-81ab-9c96f3e102ac
+		sourceColumn: Clase_Predominante
+
+	column Proyectos_Activos_Distrito
+		dataType: int64
+		summarizeBy: none
+		lineageTag: 37d46ea9-1c8c-5184-be24-11552e0f0a18
+		sourceColumn: Proyectos_Activos_Distrito
+
+	column Minerales_P90_En_Distrito
+		dataType: int64
+		summarizeBy: none
+		lineageTag: 48afd6e2-6fa0-5c81-8b9b-736099d940e2
+		sourceColumn: Minerales_P90_En_Distrito
+
+	column Clasificacion_Exploracion
+		dataType: string
+		summarizeBy: none
+		lineageTag: d7bf3034-a283-572e-8bbc-86efe9eba573
+		sourceColumn: Clasificacion_Exploracion
+
+	column Indice_Oportunidad_Inversion
+		dataType: double
+		formatString: 0.00
+		summarizeBy: none
+		lineageTag: b542a6e4-1049-516f-890a-7dbbe0e9d118
+		sourceColumn: Indice_Oportunidad_Inversion
+
+	partition 'Fact_Prospectividad_Distrito' = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\Fact_Prospectividad_Distrito.csv"), [Delimiter=",", Columns=21, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				TypedTable = Table.TransformColumnTypes(PromotedHeaders, {{"UBIGEO", type text}, {"Mineral_ID", type text}, {"Pixel_Count", Int64.Type}, {"Area_Evaluada_km2", type number}, {"Percentil_Promedio", type number}, {"Percentil_Mediana", type number}, {"Percentil_P90", type number}, {"Percentil_Max", type number}, {"Area_Alta_km2", type number}, {"Area_Muy_Alta_km2", type number}, {"Area_Extrema_km2", type number}, {"Area_P90_Libre_km2", type number}, {"Area_P90_Concesionada_km2", type number}, {"Area_P90_ANP_km2", type number}, {"Pct_Distrito_Muy_Alto", type number}, {"Pct_P90_Libre", type number}, {"Clase_Predominante", type text}, {"Proyectos_Activos_Distrito", Int64.Type}, {"Minerales_P90_En_Distrito", Int64.Type}, {"Clasificacion_Exploracion", type text}, {"Indice_Oportunidad_Inversion", type number}}, "en-US")
+			in
+				TypedTable

@@ -1,0 +1,70 @@
+table Dim_Mineral
+	lineageTag: cf84cb71-50f8-5e12-955e-70d78b6b9172
+
+	column Mineral_ID
+		dataType: string
+		sortByColumn: Orden_Mineral
+		summarizeBy: none
+		lineageTag: c90b411d-225e-5c6a-8feb-371c9e8c4ac0
+		sourceColumn: Mineral_ID
+
+	column Nombre_Mineral
+		dataType: string
+		sortByColumn: Orden_Mineral
+		summarizeBy: none
+		lineageTag: e2de2479-b4a3-5198-aa04-f4457a8cfbdb
+		sourceColumn: Nombre_Mineral
+
+	column Nombre_Corto
+		dataType: string
+		sortByColumn: Orden_Mineral
+		summarizeBy: none
+		lineageTag: 8fce6b5b-d358-5dc7-92c3-1b2a01f50f1c
+		sourceColumn: Nombre_Corto
+
+	column Categoria
+		dataType: string
+		summarizeBy: none
+		lineageTag: 502abed0-61ce-5494-ac8e-502ab2a5d12f
+		sourceColumn: Categoria
+
+	column Alcance_Geografico
+		dataType: string
+		summarizeBy: none
+		lineageTag: 2f1900db-e970-5cdc-861b-05e0fd1269c0
+		sourceColumn: Alcance_Geografico
+
+	column Algoritmo
+		dataType: string
+		summarizeBy: none
+		lineageTag: 0ca3d63d-eddf-5a13-99f3-108467befafb
+		sourceColumn: Algoritmo
+
+	column Demanda_Transicion
+		dataType: string
+		summarizeBy: none
+		lineageTag: 2d7229a9-7324-54c0-9802-79eb3bc6610d
+		sourceColumn: Demanda_Transicion
+
+	column Orden_Mineral
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: a904a428-c920-5557-872c-615c36e825f4
+		sourceColumn: Orden_Mineral
+
+	column Descripcion
+		dataType: string
+		summarizeBy: none
+		lineageTag: a6266bf4-7694-570c-b49c-bbfdb8bcaea8
+		sourceColumn: Descripcion
+
+	partition 'Dim_Mineral' = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\Dim_Mineral.csv"), [Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				TypedTable = Table.TransformColumnTypes(PromotedHeaders, {{"Mineral_ID", type text}, {"Nombre_Mineral", type text}, {"Nombre_Corto", type text}, {"Categoria", type text}, {"Alcance_Geografico", type text}, {"Algoritmo", type text}, {"Demanda_Transicion", type text}, {"Orden_Mineral", Int64.Type}, {"Descripcion", type text}}, "en-US")
+			in
+				TypedTable

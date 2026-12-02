@@ -1,0 +1,65 @@
+﻿Mineral_A,Mineral_A_Nombre,Mineral_B,Mineral_B_Nombre,Correlacion_Pearson,Celdas_Coincidencia_P85,Celdas_Coincidencia_P90,Pct_Solapamiento_P85,Sinergia_Nivel
+Au_IRD,Oro (Au),Au_IRD,Oro (Au),1.0,603,199,1.0,Autocorrelación (1.00)
+Au_IRD,Oro (Au),Co,Cobalto,0.3191,14,0,0.0232,Moderada (0.25-0.45)
+Au_IRD,Oro (Au),Ni,Níquel,0.1818,0,0,0.0,Baja / Independiente
+Au_IRD,Oro (Au),TREO,Tierras Raras,0.3244,51,1,0.0846,Moderada (0.25-0.45)
+Au_IRD,Oro (Au),U,Uranio,0.337,11,0,0.0182,Moderada (0.25-0.45)
+Au_IRD,Oro (Au),As,Arsénico,0.5002,26,0,0.0431,Alta (0.45-0.65)
+Au_IRD,Oro (Au),VMS,VMS (Cu-Zn),0.2165,4,0,0.0066,Baja / Independiente
+Au_IRD,Oro (Au),IOCG,IOCG (Cu-Au),0.3563,29,1,0.0481,Moderada (0.25-0.45)
+Co,Cobalto,Au_IRD,Oro (Au),0.3191,14,0,0.029,Moderada (0.25-0.45)
+Co,Cobalto,Co,Cobalto,1.0,482,107,1.0,Autocorrelación (1.00)
+Co,Cobalto,Ni,Níquel,0.4565,1,0,0.0021,Alta (0.45-0.65)
+Co,Cobalto,TREO,Tierras Raras,0.1721,24,1,0.0498,Baja / Independiente
+Co,Cobalto,U,Uranio,0.513,36,0,0.0747,Alta (0.45-0.65)
+Co,Cobalto,As,Arsénico,0.4653,53,0,0.11,Alta (0.45-0.65)
+Co,Cobalto,VMS,VMS (Cu-Zn),0.4296,92,16,0.1909,Moderada (0.25-0.45)
+Co,Cobalto,IOCG,IOCG (Cu-Au),0.5232,225,29,0.4668,Alta (0.45-0.65)
+Ni,Níquel,Au_IRD,Oro (Au),0.1818,0,0,0.0,Baja / Independiente
+Ni,Níquel,Co,Cobalto,0.4565,1,0,0.5,Alta (0.45-0.65)
+Ni,Níquel,Ni,Níquel,1.0,2,0,1.0,Autocorrelación (1.00)
+Ni,Níquel,TREO,Tierras Raras,0.3014,1,0,0.5,Moderada (0.25-0.45)
+Ni,Níquel,U,Uranio,0.1622,0,0,0.0,Baja / Independiente
+Ni,Níquel,As,Arsénico,0.2373,0,0,0.0,Baja / Independiente
+Ni,Níquel,VMS,VMS (Cu-Zn),0.285,0,0,0.0,Moderada (0.25-0.45)
+Ni,Níquel,IOCG,IOCG (Cu-Au),0.2751,0,0,0.0,Moderada (0.25-0.45)
+TREO,Tierras Raras,Au_IRD,Oro (Au),0.3244,51,1,0.1097,Moderada (0.25-0.45)
+TREO,Tierras Raras,Co,Cobalto,0.1721,24,1,0.0516,Baja / Independiente
+TREO,Tierras Raras,Ni,Níquel,0.3014,1,0,0.0022,Moderada (0.25-0.45)
+TREO,Tierras Raras,TREO,Tierras Raras,1.0,465,172,1.0,Autocorrelación (1.00)
+TREO,Tierras Raras,U,Uranio,0.262,26,4,0.0559,Moderada (0.25-0.45)
+TREO,Tierras Raras,As,Arsénico,0.064,17,0,0.0366,Baja / Independiente
+TREO,Tierras Raras,VMS,VMS (Cu-Zn),-0.0956,0,0,0.0,Baja / Independiente
+TREO,Tierras Raras,IOCG,IOCG (Cu-Au),0.417,86,13,0.1849,Moderada (0.25-0.45)
+U,Uranio,Au_IRD,Oro (Au),0.337,11,0,0.0401,Moderada (0.25-0.45)
+U,Uranio,Co,Cobalto,0.513,36,0,0.1314,Alta (0.45-0.65)
+U,Uranio,Ni,Níquel,0.1622,0,0,0.0,Baja / Independiente
+U,Uranio,TREO,Tierras Raras,0.262,26,4,0.0949,Moderada (0.25-0.45)
+U,Uranio,U,Uranio,1.0,274,33,1.0,Autocorrelación (1.00)
+U,Uranio,As,Arsénico,0.3863,79,1,0.2883,Moderada (0.25-0.45)
+U,Uranio,VMS,VMS (Cu-Zn),0.1124,22,2,0.0803,Baja / Independiente
+U,Uranio,IOCG,IOCG (Cu-Au),0.507,129,15,0.4708,Alta (0.45-0.65)
+As,Arsénico,Au_IRD,Oro (Au),0.5002,26,0,0.0558,Alta (0.45-0.65)
+As,Arsénico,Co,Cobalto,0.4653,53,0,0.1137,Alta (0.45-0.65)
+As,Arsénico,Ni,Níquel,0.2373,0,0,0.0,Baja / Independiente
+As,Arsénico,TREO,Tierras Raras,0.064,17,0,0.0365,Baja / Independiente
+As,Arsénico,U,Uranio,0.3863,79,1,0.1695,Moderada (0.25-0.45)
+As,Arsénico,As,Arsénico,1.0,466,67,1.0,Autocorrelación (1.00)
+As,Arsénico,VMS,VMS (Cu-Zn),0.3406,47,3,0.1009,Moderada (0.25-0.45)
+As,Arsénico,IOCG,IOCG (Cu-Au),0.3612,117,6,0.2511,Moderada (0.25-0.45)
+VMS,VMS (Cu-Zn),Au_IRD,Oro (Au),0.2165,4,0,0.0046,Baja / Independiente
+VMS,VMS (Cu-Zn),Co,Cobalto,0.4296,92,16,0.1049,Moderada (0.25-0.45)
+VMS,VMS (Cu-Zn),Ni,Níquel,0.285,0,0,0.0,Moderada (0.25-0.45)
+VMS,VMS (Cu-Zn),TREO,Tierras Raras,-0.0956,0,0,0.0,Baja / Independiente
+VMS,VMS (Cu-Zn),U,Uranio,0.1124,22,2,0.0251,Baja / Independiente
+VMS,VMS (Cu-Zn),As,Arsénico,0.3406,47,3,0.0536,Moderada (0.25-0.45)
+VMS,VMS (Cu-Zn),VMS,VMS (Cu-Zn),1.0,877,347,1.0,Autocorrelación (1.00)
+VMS,VMS (Cu-Zn),IOCG,IOCG (Cu-Au),0.3593,62,17,0.0707,Moderada (0.25-0.45)
+IOCG,IOCG (Cu-Au),Au_IRD,Oro (Au),0.3563,29,1,0.0287,Moderada (0.25-0.45)
+IOCG,IOCG (Cu-Au),Co,Cobalto,0.5232,225,29,0.223,Alta (0.45-0.65)
+IOCG,IOCG (Cu-Au),Ni,Níquel,0.2751,0,0,0.0,Moderada (0.25-0.45)
+IOCG,IOCG (Cu-Au),TREO,Tierras Raras,0.417,86,13,0.0852,Moderada (0.25-0.45)
+IOCG,IOCG (Cu-Au),U,Uranio,0.507,129,15,0.1278,Alta (0.45-0.65)
+IOCG,IOCG (Cu-Au),As,Arsénico,0.3612,117,6,0.116,Moderada (0.25-0.45)
+IOCG,IOCG (Cu-Au),VMS,VMS (Cu-Zn),0.3593,62,17,0.0614,Moderada (0.25-0.45)
+IOCG,IOCG (Cu-Au),IOCG,IOCG (Cu-Au),1.0,1009,414,1.0,Autocorrelación (1.00)

@@ -1,0 +1,152 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 2,
+        "y": 75.333335876464844
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1145.8117939695085,
+            "y": 373.61143988561525
+          },
+          "nodeIndex": "_Medidas",
+          "nodeLineageTag": "ed9a86ba-f73e-59d9-a445-0b63b47ed878",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 337.02269579234365,
+            "y": 181.28248463668251
+          },
+          "nodeIndex": "Dim_Distrito",
+          "nodeLineageTag": "44830a01-95ae-5e0a-ba41-9e2e16b682bc",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 624.78909227576753,
+            "y": 516.86905497938187
+          },
+          "nodeIndex": "Dim_Mineral",
+          "nodeLineageTag": "f81f08e4-b1ac-5567-bfd1-4b894085803e",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 911.81179396950847,
+            "y": 697.22287977123051
+          },
+          "nodeIndex": "Fact_Catastro_Prospectividad",
+          "nodeLineageTag": "c0ea4e0c-ce84-5c95-8e88-af054b10b18c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 50.011817554837194,
+            "y": 433.73764236433794
+          },
+          "nodeIndex": "Fact_Grilla_Multimineral",
+          "nodeLineageTag": "ef805c23-39e8-50f1-b24b-169e656474c4",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 911.790279874463,
+            "y": 216.6689806285508
+          },
+          "nodeIndex": "Fact_Oportunidad_Territorial",
+          "nodeLineageTag": "5cc3be2d-6dd4-53f0-88e9-1992c4653340",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 337.662133067598,
+            "y": 504.8027200934788
+          },
+          "nodeIndex": "Fact_Prospectividad_Distrito",
+          "nodeLineageTag": "68c64d63-fa1d-5f71-8626-8e08359ab944",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": -50
+          },
+          "nodeIndex": "Fact_Proyectos_Mineros",
+          "nodeLineageTag": "ff24f9c7-7aaf-5850-b172-96f6e3a5674c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 1379.8117939695085,
+            "y": 411.61143988561525
+          },
+          "nodeIndex": "Dim_Departamento",
+          "nodeLineageTag": "075cbba4-110c-55d4-a37b-7a5f909ff19b",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1663.8117939695085,
+            "y": 375.61143988561525
+          },
+          "nodeIndex": "Fact_Correlacion_Minerales",
+          "nodeLineageTag": "f0067ffb-88c2-5c48-bb42-7b0d53448ae6",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

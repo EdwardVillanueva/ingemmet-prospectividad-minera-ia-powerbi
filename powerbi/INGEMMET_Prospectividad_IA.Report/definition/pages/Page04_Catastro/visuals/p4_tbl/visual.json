@@ -1,0 +1,242 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "p4_tbl",
+  "position": {
+    "x": 16,
+    "y": 478,
+    "z": 1300,
+    "height": 210,
+    "width": 1248,
+    "tabOrder": 1300
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Catastro_Prospectividad"
+                    }
+                  },
+                  "Property": "Concesion"
+                }
+              },
+              "queryRef": "Fact_Catastro_Prospectividad.Concesion",
+              "displayName": "Concesión"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Catastro_Prospectividad"
+                    }
+                  },
+                  "Property": "Titular"
+                }
+              },
+              "queryRef": "Fact_Catastro_Prospectividad.Titular",
+              "displayName": "Titular"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Catastro_Prospectividad"
+                    }
+                  },
+                  "Property": "Tipo_Titular"
+                }
+              },
+              "queryRef": "Fact_Catastro_Prospectividad.Tipo_Titular",
+              "displayName": "Tipo Titular"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Catastro_Prospectividad"
+                    }
+                  },
+                  "Property": "Estado_Catastro"
+                }
+              },
+              "queryRef": "Fact_Catastro_Prospectividad.Estado_Catastro",
+              "displayName": "Estado"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Catastro_Prospectividad"
+                    }
+                  },
+                  "Property": "Sustancia"
+                }
+              },
+              "queryRef": "Fact_Catastro_Prospectividad.Sustancia",
+              "displayName": "Sustancia"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Catastro_Prospectividad"
+                    }
+                  },
+                  "Property": "Tamano_Concesion"
+                }
+              },
+              "queryRef": "Fact_Catastro_Prospectividad.Tamano_Concesion",
+              "displayName": "Tamaño"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Mineral"
+                    }
+                  },
+                  "Property": "Nombre_Corto"
+                }
+              },
+              "queryRef": "Dim_Mineral.Nombre_Corto",
+              "displayName": "Mineral"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Catastro_Prospectividad"
+                    }
+                  },
+                  "Property": "Area_En_P90_ha"
+                }
+              },
+              "queryRef": "Fact_Catastro_Prospectividad.Area_En_P90_ha",
+              "displayName": "Ha en P90"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Catastro_Prospectividad"
+                    }
+                  },
+                  "Property": "Percentil_Max"
+                }
+              },
+              "queryRef": "Fact_Catastro_Prospectividad.Percentil_Max",
+              "displayName": "Fav. IA"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Fact_Catastro_Prospectividad"
+                  }
+                },
+                "Property": "Area_En_P90_ha"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Explorador de Concesiones en Zonas de Alta Favorabilidad (>= P85)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

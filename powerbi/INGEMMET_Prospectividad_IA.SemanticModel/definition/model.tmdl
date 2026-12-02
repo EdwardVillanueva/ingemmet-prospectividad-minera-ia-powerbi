@@ -1,0 +1,18 @@
+model Model
+	culture: es-PE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-PE
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+ref table Dim_Departamento
+ref table Dim_Mineral
+ref table Dim_Distrito
+ref table Fact_Prospectividad_Distrito
+ref table Fact_Oportunidad_Territorial
+ref table Fact_Grilla_Multimineral
+ref table Fact_Correlacion_Minerales
+ref table Fact_Catastro_Prospectividad
+ref table Fact_Proyectos_Mineros
+ref table _Medidas

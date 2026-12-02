@@ -1,0 +1,39 @@
+relationship 17a58101-b28f-5a1f-9c93-323b72e39844
+	fromColumn: Dim_Distrito.Departamento
+	toColumn: Dim_Departamento.Departamento
+
+relationship cf6373d5-00b7-579e-a9d6-9a1cc423c01f
+	fromColumn: Fact_Oportunidad_Territorial.Departamento
+	toColumn: Dim_Departamento.Departamento
+
+relationship 4c874fcb-3f9f-5b97-b7cf-7b00c810a038
+	fromColumn: Fact_Catastro_Prospectividad.Departamento_Principal
+	toColumn: Dim_Departamento.Departamento
+
+relationship c6b6e9b9-3ffd-5d4c-a866-aca3e2e7787e
+	fromColumn: Fact_Prospectividad_Distrito.UBIGEO
+	toColumn: Dim_Distrito.UBIGEO
+
+relationship b529a8cf-13ea-582a-a0da-d0618b0d980b
+	fromColumn: Fact_Grilla_Multimineral.UBIGEO
+	toColumn: Dim_Distrito.UBIGEO
+
+relationship 2787a6c0-d83a-5b9f-a43b-9191bf75472d
+	fromColumn: Fact_Proyectos_Mineros.UBIGEO
+	toColumn: Dim_Distrito.UBIGEO
+
+relationship e3f9dfd4-07d2-56de-98dc-813f96be834a
+	fromColumn: Fact_Prospectividad_Distrito.Mineral_ID
+	toColumn: Dim_Mineral.Mineral_ID
+
+relationship 9ade7676-ba51-5670-a3fb-d7f850b32266
+	fromColumn: Fact_Oportunidad_Territorial.Mineral_ID
+	toColumn: Dim_Mineral.Mineral_ID
+
+relationship eb75d640-ed56-5a41-9ce6-a69bfabbdfa9
+	fromColumn: Fact_Catastro_Prospectividad.Mineral_ID
+	toColumn: Dim_Mineral.Mineral_ID
+
+relationship 4f8874af-d310-5740-877a-8fb455a4c048
+	fromColumn: Fact_Correlacion_Minerales.Mineral_A
+	toColumn: Dim_Mineral.Mineral_ID
